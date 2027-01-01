@@ -1,7 +1,7 @@
 // Офлайн-кэш. При установке скачивается весь курс целиком — в поездке приложение работает без интернета.
 // Приложение и course.json: сначала сеть, при отсутствии — кэш. Уроки и темы: сразу из кэша с тихим обновлением.
 // Префикс ita- свой: на том же домене живёт LearnSpanish (esp-), чужие кэши не трогаем.
-const C = 'ita-v1';
+const C = 'ita-v2';
 const CORE = ['./', 'index.html', 'manifest.json', 'icon.svg', 'icon-180.png', 'icon-512.png', 'data/course.json', 'data/verbs.json', 'data/gloss.json', 'data/phrases.json'];
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(C);
