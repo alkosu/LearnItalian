@@ -1,0 +1,237 @@
+@id v-10
+@level A1
+@title In aeroporto
+@ru В аэропорту
+l'aeroporto | аэропорт | L'aeroporto è lontano dal centro. = Аэропорт далеко от центра.
+l'aereo | самолёт | L'aereo parte alle sette. = Самолёт вылетает в семь.
+il volo | рейс, полёт | Il volo è in orario. = Рейс по расписанию.
+la carta d'imbarco | посадочный талон | Ecco la carta d'imbarco. = Вот посадочный талон.
+l'imbarco | посадка | L'imbarco è alle nove. = Посадка в девять.
+l'uscita | выход | L'uscita B12 è a sinistra. = Выход B12 слева.
+il bagaglio | багаж | Il mio bagaglio non è arrivato. = Мой багаж не прилетел.
+il bagaglio a mano | ручная кладь | Ho solo il bagaglio a mano. = У меня только ручная кладь.
+il ritiro bagagli | выдача багажа | Dov'è il ritiro bagagli? = Где выдача багажа?
+la dogana | таможня | Passiamo la dogana insieme. = Мы вместе проходим таможню.
+il controllo | контроль, проверка | Il controllo passaporti è lì. = Паспортный контроль там.
+il passeggero | пассажир | Il passeggero aspetta al banco. = Пассажир ждёт у стойки.
+atterrare | приземляться | L'aereo sta per atterrare. = Самолёт вот-вот приземлится.
+decollare | взлетать | Siamo pronti a decollare. = Мы готовы взлетать.
+cancellato, -a | отменён | Il volo è cancellato. = Рейс отменён.
+la navetta | шаттл | La navetta passa ogni ora. = Шаттл ходит каждый час.
+la fila | очередь | La fila è lunghissima. = Очередь длиннющая.
+il corridoio | проход | Un posto sul corridoio. = Место у прохода.
+la cintura | ремень | Allacci la cintura, per favore. = Пристегните ремень, пожалуйста.
+
+@id v-11
+@level A1
+@title Muoversi in città
+@ru Городской транспорт
+l'autobus | автобус (городской) | L'autobus passa ogni dieci minuti. = Автобус ходит каждые десять минут.
+il pullman | междугородний автобус | Il pullman per Siena parte da qui. = Автобус в Сиену отправляется отсюда.
+la metropolitana | метро | La metropolitana chiude a mezzanotte. = Метро закрывается в полночь.
+il tram | трамвай | Il tram va in centro. = Трамвай идёт в центр.
+il taxi | такси | Può chiamare un taxi? Il taxi arriva subito. = Можете вызвать такси? Такси сейчас приедет.
+il traghetto | паром | Il traghetto per l'isola parte alle otto. = Паром на остров отходит в восемь.
+la fermata | остановка | Dov'è la fermata dell'autobus? = Где остановка автобуса?
+la prossima | следующая | Scendo alla prossima. È la prossima! = Я выхожу на следующей. Это следующая!
+il capolinea | конечная остановка | Il capolinea è la stazione. = Конечная — вокзал.
+la linea | линия | Prenda la linea A. = Поезжайте по линии A.
+la corsa | поездка (разовая); рейс | Un biglietto per una corsa. = Билет на одну поездку.
+il giornaliero | билет на день | Conviene il giornaliero. = Выгоднее билет на день.
+l'abbonamento | проездной | L'abbonamento vale tre giorni. = Проездной действует три дня.
+la tabaccheria | табачная лавка (там продают билеты) | I biglietti si comprano in tabaccheria. = Билеты покупают в табачной лавке.
+la bicicletta | велосипед | Giriamo la città in bicicletta. = Мы ездим по городу на велосипеде.
+a piedi | пешком | Andiamo a piedi? = Пойдём пешком?
+veloce | быстрый | Qual è il modo più veloce? = Какой способ самый быстрый?
+pieno, -a | полный | L'autobus è pieno. = Автобус полный.
+la multa | штраф | La multa è di cinquanta euro. = Штраф — пятьдесят евро.
+
+@id v-12
+@level A1
+@title La città e le direzioni
+@ru Город и дорога
+la città | город | La città è piccola. = Город маленький.
+il centro | центр | Il centro storico è pedonale. = Исторический центр — пешеходный.
+la strada | дорога, улица | È questa la strada giusta? = Это правильная дорога?
+la via | улица (в адресах) | L'albergo è in via Garibaldi. = Гостиница на улице Гарибальди.
+la piazza | площадь | La piazza è piena di gente. = Площадь полна людей.
+il ponte | мост | Attraversi il ponte. = Перейдите мост.
+l'angolo | угол | Il bar è all'angolo. L'angolo è lì. = Бар на углу. Угол вон там.
+l'incrocio | перекрёсток | All'incrocio giri a destra. L'incrocio è vicino. = На перекрёстке поверните направо. Перекрёсток близко.
+il semaforo | светофор | Al semaforo vada dritto. Il semaforo è rosso. = На светофоре идите прямо. Светофор красный.
+a destra | направо, справа | Il bagno è a destra. = Туалет справа.
+a sinistra | налево, слева | Giri a sinistra. = Поверните налево.
+dritto | прямо | Vada sempre dritto. = Идите всё время прямо.
+vicino | близко, рядом | È vicino, due minuti. = Это близко, две минуты.
+lontano | далеко | È lontano da qui? = Это далеко отсюда?
+davanti a | перед | Il taxi è davanti a casa. = Такси перед домом.
+dietro | за, позади | Il parcheggio è dietro l'albergo. = Парковка за гостиницей.
+di fronte a | напротив | La farmacia è di fronte a noi. = Аптека напротив нас.
+accanto a | рядом с | Il bar è accanto a una chiesa. = Бар рядом с церковью.
+in fondo | в конце (коридора, улицы) | Il bagno è in fondo a destra. = Туалет в конце справа.
+qui | здесь | Siamo qui. = Мы здесь.
+lì | там | La stazione è lì. = Вокзал там.
+la mappa | карта (города) | Ha una mappa della città? = У вас есть карта города?
+
+@id v-13
+@level A1
+@title In albergo
+@ru В гостинице
+l'albergo | гостиница, отель | L'albergo è vicino al mare. = Гостиница рядом с морем.
+la camera | номер, комната | La camera è pronta. = Номер готов.
+la camera singola | одноместный номер | Vorrei una camera singola. = Мне нужен одноместный номер.
+la camera matrimoniale | номер с двуспальной кроватью | Una camera matrimoniale per due notti. = Номер с двуспальной кроватью на две ночи.
+la prenotazione | бронирование | Ho una prenotazione a nome Ivanov. = У меня бронь на имя Иванов.
+la chiave | ключ | Ecco la chiave della camera. = Вот ключ от номера.
+la reception | стойка регистрации | La reception è aperta tutta la notte. = Стойка регистрации открыта всю ночь.
+il piano | этаж | A che piano è? Al primo piano. = На каком этаже? На втором (букв. «первом»).
+il pianterreno | первый этаж (на уровне улицы) | La sala è al pianterreno. = Зал на первом этаже.
+l'ascensore | лифт | L'ascensore non funziona. = Лифт не работает.
+le scale | лестница | Prendiamo le scale. = Пойдём по лестнице.
+la vista | вид | Una camera con vista mare. = Номер с видом на море.
+l'aria condizionata | кондиционер | L'aria condizionata è rotta. = Кондиционер сломан.
+il riscaldamento | отопление | Il riscaldamento è spento. = Отопление выключено.
+la tassa di soggiorno | туристический сбор | La tassa di soggiorno si paga qui. = Туристический сбор платят здесь.
+incluso, -a | включённый в цену | La colazione è inclusa. = Завтрак включён.
+libero, -a | свободный | Avete una camera libera? = У вас есть свободный номер?
+occupato, -a | занятый | Il bagno è occupato. = Туалет занят.
+rumoroso, -a | шумный | La camera è troppo rumorosa. = Номер слишком шумный.
+tranquillo, -a | тихий, спокойный | Vorrei una camera tranquilla. = Мне бы тихий номер.
+l'appartamento | квартира, апартаменты | L'appartamento ha due camere. = В квартире две спальни.
+l'ospite | гость | L'ospite arriva stasera. = Гость приезжает сегодня вечером.
+
+@id v-14
+@level A1
+@title La camera e il bagno
+@ru В номере: вещи и ванная
+il letto | кровать | Il letto è comodo. = Кровать удобная.
+il cuscino | подушка | Posso avere un altro cuscino? = Можно ещё одну подушку?
+la coperta | одеяло, плед | Una coperta in più, per favore. = Ещё одно одеяло, пожалуйста.
+le lenzuola | постельное бельё | Le lenzuola sono pulite. = Бельё чистое.
+il bagno | ванная, туалет | Il bagno è in camera? = Ванная в номере?
+la doccia | душ | La doccia è fredda. = Душ холодный.
+l'asciugamano | полотенце | L'asciugamano è bagnato. = Полотенце мокрое.
+il sapone | мыло | Non c'è il sapone. = Нет мыла.
+la carta igienica | туалетная бумага | È finita la carta igienica. = Закончилась туалетная бумага.
+l'asciugacapelli | фен | L'asciugacapelli non funziona. = Фен не работает.
+la finestra | окно | La finestra non si apre. = Окно не открывается.
+la porta | дверь | La porta non si chiude. = Дверь не закрывается.
+la luce | свет | La luce è accesa. = Свет включён.
+la presa | розетка | Dov'è la presa? = Где розетка?
+il caricabatterie | зарядное устройство | Ho dimenticato il caricabatterie. = Я забыл зарядку.
+il frigorifero | холодильник | Il frigorifero è vuoto. = Холодильник пустой.
+la cassaforte | сейф | La cassaforte è nell'armadio. = Сейф в шкафу.
+l'armadio | шкаф | L'armadio è grande. = Шкаф большой.
+la sedia | стул | Manca una sedia. = Не хватает одного стула.
+pulito, -a | чистый | La camera è pulita. = Номер чистый.
+sporco, -a | грязный | L'asciugamano è sporco. = Полотенце грязное.
+rotto, -a | сломанный | La doccia è rotta. = Душ сломан.
+
+@id v-15
+@level A1
+@title Negozi e soldi
+@ru Магазины и деньги
+il negozio | магазин | Il negozio apre alle nove. = Магазин открывается в девять.
+il supermercato | супермаркет | C'è un supermercato qui vicino? = Здесь рядом есть супермаркет?
+il mercato | рынок | Il mercato è in piazza. = Рынок на площади.
+i soldi | деньги | Non ho abbastanza soldi. = У меня недостаточно денег.
+i contanti | наличные | Pago in contanti. = Я плачу наличными.
+la carta di credito | кредитная карта | Accettate la carta di credito? = Вы принимаете кредитные карты?
+il bancomat | банкомат; банковская карта | Il bancomat più vicino è in piazza. = Ближайший банкомат на площади.
+il resto | сдача | Tenga il resto. = Сдачи не надо.
+il prezzo | цена | Il prezzo è buono. = Цена хорошая.
+lo sconto | скидка | Mi fa uno sconto? = Сделаете мне скидку?
+i saldi | распродажа | A luglio ci sono i saldi. = В июле распродажи.
+caro, -a | дорогой | È troppo caro per me. = Это слишком дорого для меня.
+economico, -a | недорогой | Cerco un albergo economico. = Я ищу недорогую гостиницу.
+gratis | бесплатно | L'ingresso è gratis. = Вход бесплатный.
+la busta | пакет | Vuole una busta? = Вам нужен пакет?
+il regalo | подарок | È un regalo per mia moglie. = Это подарок для моей жены.
+il ricordo | сувенир; воспоминание | Un piccolo ricordo di Venezia. = Маленький сувенир из Венеции.
+la cartolina | открытка | Una cartolina e un francobollo. = Открытка и марка.
+un etto | сто граммов | Un etto di prosciutto, per favore. = Сто граммов ветчины, пожалуйста.
+un chilo | килограмм | Un chilo di pomodori. = Килограмм помидоров.
+abbastanza | достаточно, довольно | È abbastanza grande. = Он достаточно большой.
+aperto, -a | открытый | Il negozio è aperto fino alle otto. = Магазин открыт до восьми.
+chiuso, -a | закрытый | Oggi è chiuso. = Сегодня закрыто.
+
+@id v-16
+@level A1
+@title Vestiti e colori
+@ru Одежда и цвета
+la maglietta | футболка | Una maglietta di cotone. = Хлопковая футболка.
+la camicia | рубашка | La camicia bianca mi piace. = Белая рубашка мне нравится.
+i pantaloni | брюки | I pantaloni sono lunghi. = Брюки длинные.
+la gonna | юбка | Posso provare la gonna? = Можно примерить юбку?
+il vestito | платье; костюм | Il vestito rosso è bello. = Красное платье красивое.
+la giacca | куртка, пиджак | Fa freddo, prendi la giacca. = Холодно, возьми куртку.
+le scarpe | обувь, туфли | Le scarpe sono comode. = Туфли удобные.
+il cappello | шляпа, шапка | Con il sole serve il cappello. = На солнце нужна шляпа.
+gli occhiali da sole | солнечные очки | Ho perso gli occhiali da sole. = Я потерял солнечные очки.
+il costume da bagno | купальник, плавки | Ho dimenticato il costume da bagno. = Я забыл купальник.
+la borsa | сумка | La borsa è di pelle. = Сумка кожаная.
+la taglia | размер (одежды) | Che taglia porta? = Какой размер вы носите?
+il numero | номер; размер обуви | Che numero di scarpe porta? = Какой размер обуви вы носите?
+il camerino | примерочная | Il camerino è in fondo. = Примерочная в конце.
+stretto, -a | узкий, тесный | È stretto, avete una taglia più grande? = Тесно, есть размер побольше?
+largo, -a | широкий, свободный | Il vestito è largo. = Платье свободное.
+bianco, -a | белый | Un bicchiere di vino bianco. = Бокал белого вина.
+nero, -a | чёрный | Una borsa nera, per favore. = Чёрную сумку, пожалуйста.
+rosso, -a | красный | La linea rossa della metro. = Красная линия метро.
+verde | зелёный | Il semaforo è verde. = Светофор зелёный.
+azzurro, -a | голубой | Il mare è azzurro. = Море голубое.
+giallo, -a | жёлтый | La maglietta gialla costa dieci euro. = Жёлтая футболка стоит десять евро.
+blu | синий | Vorrei la camicia blu. = Я бы хотел синюю рубашку.
+
+@id v-17
+@level A1
+@title Salute e farmacia
+@ru Здоровье и аптека
+la farmacia | аптека | C'è una farmacia aperta? = Есть открытая аптека?
+il medico | врач | Ho bisogno di un medico. = Мне нужен врач.
+l'ospedale | больница | L'ospedale è lontano? = Больница далеко?
+il pronto soccorso | приёмный покой, неотложка | Dov'è il pronto soccorso? = Где отделение неотложной помощи?
+la medicina | лекарство | Prendo questa medicina. = Я принимаю это лекарство.
+la ricetta | рецепт | Serve la ricetta? = Нужен рецепт?
+la febbre | температура, жар | Il bambino ha la febbre. = У ребёнка температура.
+la tosse | кашель | Qualcosa per la tosse, per favore. = Что-нибудь от кашля, пожалуйста.
+il mal di testa | головная боль | Ho il mal di testa da ieri. = У меня со вчерашнего дня болит голова.
+la testa | голова | Mi fa male la testa. = У меня болит голова.
+la gola | горло | Mi fa male la gola. = У меня болит горло.
+lo stomaco | желудок | Mi fa male lo stomaco. = У меня болит желудок.
+il dente | зуб | Mi fa male un dente. = У меня болит зуб.
+la schiena | спина | Mi fa male la schiena. = У меня болит спина.
+la gamba | нога (от бедра до стопы) | Mi fa male la gamba. = У меня болит нога.
+il piede | стопа, нога | Il piede è gonfio. = Стопа опухла.
+la mano | рука (кисть) | Mi sono tagliato la mano. = Я порезал руку.
+il cerotto | пластырь | Una scatola di cerotti. Un cerotto, per favore. = Коробка пластырей. Один пластырь, пожалуйста.
+la crema solare | солнцезащитный крем | Vorrei una crema solare. = Мне нужен солнцезащитный крем.
+la zanzara | комар | La zanzara mi ha punto. = Меня укусил комар.
+malato, -a | больной | Sono malato, resto in camera. = Я болен, остаюсь в номере.
+stanco, -a | уставший | Sono stanco, torniamo? = Я устал, вернёмся?
+
+@id v-18
+@level A1
+@title Musei e monumenti
+@ru Музеи и достопримечательности
+il museo | музей | Il museo è chiuso il lunedì. = Музей закрыт по понедельникам.
+la chiesa | церковь | La chiesa è del Trecento. = Церковь четырнадцатого века.
+il duomo | собор | Il duomo è in piazza. = Собор на площади.
+il castello | замок | Il castello è sulla collina. = Замок на холме.
+la torre | башня | Saliamo sulla torre? = Поднимемся на башню?
+la mostra | выставка | La mostra finisce domenica. = Выставка заканчивается в воскресенье.
+il quadro | картина | Il quadro è di Caravaggio. = Картина — Караваджо.
+la statua | статуя | La statua è di marmo. = Статуя мраморная.
+l'ingresso | вход | L'ingresso è a destra. = Вход справа.
+la visita guidata | экскурсия | La visita guidata è in inglese. = Экскурсия на английском.
+la guida | гид; путеводитель | La guida parla russo. = Гид говорит по-русски.
+l'audioguida | аудиогид | L'audioguida è in spagnolo. = Аудиогид на испанском.
+il biglietto ridotto | льготный билет | Un biglietto ridotto per il bambino. = Льготный билет для ребёнка.
+la foto | фотография | Può farci una foto? = Можете нас сфотографировать?
+il guardaroba | гардероб | Lasci lo zaino al guardaroba. = Оставьте рюкзак в гардеробе.
+antico, -a | древний, старинный | Roma è una città antica. = Рим — древний город.
+famoso, -a | знаменитый | È una piazza famosa. = Это знаменитая площадь.
+bello, -a | красивый | Che bella vista! = Какой красивый вид!
+la fontana | фонтан | La fontana di Trevi è sempre affollata. = У фонтана Треви всегда толпа.
+il giardino | сад | Il giardino è aperto al pubblico. = Сад открыт для посетителей.
+il panorama | панорама, вид | Il panorama è stupendo. = Вид потрясающий.

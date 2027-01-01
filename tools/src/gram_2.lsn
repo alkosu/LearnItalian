@@ -1,0 +1,286 @@
+@id g-11
+@level A1
+@title Andare, venire e le preposizioni di luogo
+@ru Куда, где, откуда: a, in, da, di
+@drill pres: andare venire uscire
+= conj pres: andare venire uscire
+# Главные предлоги
+| предлог | с чем | пример |
+| a | город, остров, *casa* | *Vado a Roma. Sono a Capri.* |
+| in | страна, регион, транспорт | *in Italia, in Toscana, in treno* |
+| da | откуда; к кому | *dalla Spagna, da Mario* |
+| di | родом из города | *Sono di Mosca.* |
+| per | направление (поезд, рейс) | *il treno per Milano* |
+! В испанском *voy a Italia*, *estoy en Roma*. В итальянском предлог зависит не от «где/куда», а от места: *in Italia, a Roma* — и «в», и «куда».
+# Запомните без артикля
+*in centro, in albergo, in camera, in spiaggia, in montagna, in banca, a casa, a teatro*. Но: *al mare, al ristorante, al bar*.
+Чем ехать: *in treno, in macchina, in autobus, in aereo*, но *a piedi*.
+> Andiamo a Venezia in treno. | Мы едем в Венецию на поезде.
+> Vengo dalla Russia, ma vivo in Spagna. | Я из России, но живу в Испании.
+== EX
+c: Domani andiamo ___ Firenze. | in | *a | da || Город — *a*. %% Завтра мы едем во Флоренцию.
+c: Viviamo ___ Spagna. | a | *in | di || Страна — *in*. %% Мы живём в Испании.
+c: Andiamo ___ treno. | a | con | *in || Транспорт — *in*. %% Мы едем на поезде.
+c: Andiamo ___ piedi? | in | *a | con %% Пойдём пешком?
+c: Il treno ___ Napoli parte alle sei. | a | *per | in %% Поезд до Неаполя отправляется в шесть.
+i: Io ___ al mare. {andare} = vado %% Я иду на море.
+i: Da dove ___ Lei? {venire} = viene %% Откуда Вы?
+i: Stasera noi ___ a cena. {uscire} = usciamo %% Сегодня вечером мы идём ужинать.
+i: Questo autobus ___ in centro? {andare} = va %% Этот автобус идёт в центр?
+g: Siamo [in] Italia, [a] Roma. %% Мы в Италии, в Риме.
+o: Andiamo in spiaggia a piedi. = Мы идём на пляж пешком.
+t: Мы едем в Рим. = Andiamo a Roma / Noi andiamo a Roma
+== TEST
+c: Sono ___ Mosca. | *di | in | per || Родом из города — *di*. %% Я из Москвы.
+c: Siamo ___ albergo. | a | *in | da %% Мы в гостинице.
+i: Voi ___ a Pisa domani? {andare} = andate %% Вы едете завтра в Пизу?
+i: Loro ___ dalla Francia. {venire} = vengono %% Они из Франции.
+g: Vado [a] Capri [in] traghetto. %% Я еду на Капри на пароме.
+t: Мы едем в Италию. = Andiamo in Italia / Noi andiamo in Italia
+
+@id g-12
+@level A1
+@title Le preposizioni articolate
+@ru Предлог + артикль: al, del, nella…
+В итальянском сливаются пять предлогов со всеми артиклями — не только *al* и *del*, как в испанском.
+| | il | lo | l' | la | i | gli | le |
+| a | al | allo | all' | alla | ai | agli | alle |
+| da | dal | dallo | dall' | dalla | dai | dagli | dalle |
+| di | del | dello | dell' | della | dei | degli | delle |
+| in | nel | nello | nell' | nella | nei | negli | nelle |
+| su | sul | sullo | sull' | sulla | sui | sugli | sulle |
+*Con* и *per* пишутся отдельно: *con il latte, per la stazione*.
+# Где встретите
+- Время: *alle otto, dalle nove alle sette*.
+- Еда: *gelato alla fragola, panino al prosciutto*.
+- Место: *al bar, nella camera, sul tavolo, vicino alla stazione*.
+- «Немного, несколько»: *del pane, dei pomodori*.
+> Il museo è aperto dalle nove alle sette. | Музей открыт с девяти до семи.
+> L'ascensore è vicino alla reception. | Лифт рядом со стойкой регистрации.
+== EX
+c: Ci vediamo ___ bar. | alla | *al | a || *a + il = al*. %% Увидимся в баре.
+c: un gelato ___ fragola | al | del | *alla || *a + la = alla*. %% клубничное мороженое
+c: La cena è ___ otto. | al | *alle | nelle || Часы — *le otto*, значит *alle*. %% Ужин в восемь.
+c: La chiave è ___ tavolo. | *sul | sulla | su %% Ключ на столе.
+c: il numero ___ camera | del | *della | dalla || *di + la = della*. %% номер комнаты
+i: Il passaporto è ___ zaino. (in + lo) = nello %% Паспорт в рюкзаке.
+i: L'albergo è vicino ___ stazione. (a + la) = alla %% Гостиница рядом с вокзалом.
+i: Dov'è la fermata ___ autobus? (di + l') = dell' || *dell'autobus*. %% Где остановка автобуса?
+i: Vengo ___ aeroporto. (da + l') = dall' %% Я еду из аэропорта.
+g: Siamo aperti [dalle] nove [alle] sette. %% Мы открыты с девяти до семи.
+o: Il bagno è in fondo al corridoio. = Туалет в конце коридора.
+t: Паспорт в номере. = Il passaporto è in camera / Il passaporto è nella camera
+== TEST
+c: un panino ___ prosciutto | alla | *al | allo %% бутерброд с ветчиной
+c: Vorrei ___ pane. | *del | della | al || «Немного» — *di + il*. %% Я бы хотел хлеба.
+i: Il treno parte ___ dieci. (a + le) = alle %% Поезд отправляется в десять.
+i: I soldi sono ___ borsa. (in + la) = nella %% Деньги в сумке.
+g: Il bar è vicino [al] museo, di fronte [alla] chiesa. %% Бар рядом с музеем, напротив церкви.
+t: Увидимся в девять. = Ci vediamo alle nove / A dopo, alle nove
+
+@id g-13
+@level A1
+@title Fare, stare, dare, dire, sapere, bere
+@ru Самые нужные неправильные глаголы
+@drill pres: fare stare dare dire sapere bere
+= conj pres: fare stare sapere
+= conj pres: dare dire bere
+# Fare — глагол на все случаи
+*fare colazione* — завтракать, *fare una foto* — фотографировать, *fare il biglietto* — купить билет, *fare la fila* — стоять в очереди, *fare il bagno* — купаться. Погода: *fa caldo, fa freddo*.
+# Stare
+- Самочувствие: *Come sta? — Sto bene.*
+- Действие прямо сейчас: *stare* + герундий: *Sto guardando.* — «Я смотрю».
+! Местоположение — *essere*, а не *stare*: *Dove sei?*, хотя по-испански *¿Dónde estás?*
+# Sapere и conoscere
+*Sapere* — знать факт или уметь: *Sa dov'è la stazione?* *Conoscere* — быть знакомым: *Conosce un buon ristorante?* Так же, как *saber* и *conocer*.
+> Scusi, sa dov'è il museo? | Извините, Вы не знаете, где музей?
+> Sto solo guardando, grazie. | Я только смотрю, спасибо.
+== EX
+c: Come ___ ? — Bene, grazie. | è | *sta | fa %% Как Ваши дела? — Хорошо, спасибо.
+c: Oggi ___ molto caldo. | è | sta | *fa || О погоде — *fare*. %% Сегодня очень жарко.
+c: Scusi, ___ dov'è la stazione? | *sa | conosce | dice || Знать факт — *sapere*. %% Извините, Вы знаете, где вокзал?
+c: ___ un buon ristorante? | Sa | *Conosce | Dice || Быть знакомым с местом — *conoscere*. %% Вы знаете хороший ресторан?
+i: Noi ___ colazione al bar. {fare} = facciamo %% Мы завтракаем в баре.
+i: Io non ___ l'indirizzo. {sapere} = so %% Я не знаю адреса.
+i: Cosa ___ voi? {bere} = bevete %% Что вы пьёте?
+i: Io ___ una foto. {fare} = faccio %% Я делаю фото.
+i: Mi ___ lo scontrino, per favore? {dare, Lei} = dà || Со знаком: *dà* — глагол, *da* — предлог. %% Дадите мне чек, пожалуйста?
+i: Come si ___ in italiano? {dire} = dice %% Как это сказать по-итальянски?
+o: Sto cercando la fermata dell'autobus. = Я ищу остановку автобуса.
+t: Я не знаю. = Non lo so / Non so / Io non lo so
+== TEST
+c: Io ___ bene, grazie. | sono | *sto | ho %% У меня всё хорошо, спасибо.
+i: Loro ___ la fila. {fare} = fanno %% Они стоят в очереди.
+i: Noi non ___ il codice. {sapere} = sappiamo %% Мы не знаем кода.
+i: Io ___ solo acqua. {bere} = bevo %% Я пью только воду.
+t: Как это сказать по-итальянски? = Come si dice in italiano? / Come si dice questo in italiano?
+t: Сегодня холодно. = Oggi fa freddo / Fa freddo oggi
+
+@id g-14
+@level A1
+@title Le domande
+@ru Вопросы: dove, quando, quanto…
+# Вопросительные слова
+| | | пример |
+| dove | где, куда | *Dov'è il bagno?* |
+| quando | когда | *Quando parte?* |
+| a che ora | во сколько | *A che ora apre?* |
+| come | как | *Come si chiama?* |
+| quanto | сколько | *Quanto costa?* |
+| che / cosa / che cosa | что | *Cosa prende?* |
+| chi | кто | *Chi è?* |
+| quale | какой, который | *Quale autobus?* |
+| perché | почему; потому что | *Perché è chiuso?* |
+# Тонкости
+- *Dove + è = dov'è*, *quanto + è = quant'è*, но *qual è* — без апострофа.
+- *Quanto* согласуется: *quanto tempo, quanta acqua, quanti giorni, quante notti*.
+- *Costa* — один предмет, *costano* — несколько: *Quanto costano le cartoline?*
+- Предлог стоит впереди: *Da dove viene? Con chi viaggia?*
+> Quante notti restate? — Tre. | На сколько ночей вы остаётесь? — На три.
+> Da quale binario parte il treno? | С какого пути отправляется поезд?
+== EX
+c: ___ costa? | Quando | *Quanto | Quale %% Сколько стоит?
+c: ___ parte il treno? — Alle sei. | Dove | Chi | *A che ora %% Во сколько отправляется поезд? — В шесть.
+c: ___ si chiama? — Marco. | *Come | Chi | Cosa %% Как Вас зовут? — Марко.
+c: ___ notti restate? | Quanto | Quanti | *Quante || *Notti* — женский род, мн. ч. %% На сколько ночей вы остаётесь?
+c: ___ è la password? | Qual' | *Qual | Cosa || *Qual è* — без апострофа. %% Какой пароль?
+c: Quanto ___ i biglietti? | costa | *costano | costiamo %% Сколько стоят билеты?
+i: ___ è la fermata? — Lì, a destra. = Dov' || *dove + è = dov'è*. %% Где остановка? — Там, справа.
+i: Da ___ viene? — Dalla Spagna. = dove %% Откуда Вы? — Из Испании.
+i: ___ è chiuso il museo? — Perché è lunedì. = Perché %% Почему музей закрыт? — Потому что понедельник.
+m: Chi è? = Кто это? ; Cos'è? = Что это? ; Quant'è? = Сколько с меня? ; Dov'è? = Где это? ; Com'è? = Какой он?
+o: Da quale binario parte il treno per Roma? = С какого пути отправляется поезд в Рим?
+t: Сколько стоит номер? = Quanto costa la camera? / Quanto costa una camera? / Quanto viene la camera?
+== TEST
+c: ___ autobus va in centro? | Cosa | *Quale | Chi %% Какой автобус идёт в центр?
+c: ___ persone siete? — Due. | Quanto | Quanti | *Quante %% Сколько вас человек? — Двое.
+i: A che ___ apre la farmacia? = ora %% Во сколько открывается аптека?
+i: Con ___ viaggia? — Con mia moglie. = chi %% С кем Вы путешествуете? — С женой.
+t: Где билетная касса? = Dov'è la biglietteria? / Dove è la biglietteria?
+t: Когда закрывается музей? = Quando chiude il museo? / A che ora chiude il museo?
+
+@id g-15
+@level A1
+@title Questo, quello. Mio, tuo, Suo
+@ru Этот и тот. Мой, твой, Ваш
+# Questo и quello
+*Questo* — рядом с вами, *quello* — дальше. В магазине достаточно показать пальцем: *Vorrei questo.*
+| | ед. ч. | мн. ч. |
+| м. | *questo* panino | *questi* panini |
+| ж. | *questa* borsa | *queste* borse |
+Перед существительным *quello* меняется как артикль: *quel treno, quello zaino, quell'albergo, quella borsa; quei treni, quegli zaini, quelle borse*. Без существительного: *quello, quella, quelli, quelle*.
+# Притяжательные
+| | м. ед. | ж. ед. | м. мн. | ж. мн. |
+| мой | il mio | la mia | i miei | le mie |
+| твой | il tuo | la tua | i tuoi | le tue |
+| его, её, Ваш | il suo | la sua | i suoi | le sue |
+| наш | il nostro | la nostra | i nostri | le nostre |
+| ваш | il vostro | la vostra | i vostri | le vostre |
+| их | il loro | la loro | i loro | le loro |
+! В отличие от испанского, нужен артикль: *mi maleta* → *la mia valigia*. Исключение — один родственник: *mia moglie, mio figlio* (но *i miei figli*).
+> Questa è la mia valigia, quella no. | Этот чемодан мой, а тот нет.
+> Mia moglie è allergica alle noci. | У моей жены аллергия на орехи.
+== EX
+c: Vorrei ___ borsa, per favore. | questo | *questa | queste %% Мне эту сумку, пожалуйста.
+c: ___ posti sono liberi? | Questo | Queste | *Questi %% Эти места свободны?
+c: Dov'è ___ valigia? | mia | *la mia | il mio || Нужен артикль. %% Где мой чемодан?
+c: ___ moglie è in camera. | La mia | *Mia | Mio || Родственник в ед. ч. — без артикля. %% Моя жена в номере.
+c: Prendo ___ zaino. | quel | *quello | quella || Как артикль: *lo zaino → quello zaino*. %% Я возьму тот рюкзак.
+i: Ecco i ___ biglietti. (мои) = miei %% Вот мои билеты.
+i: Scusi, è ___ questo ombrello? (Ваш, на Lei) = Suo || После *essere* артикль можно не ставить. %% Извините, это Ваш зонт?
+i: ___ figlio ha sei anni. (наш) = Nostro %% Нашему сыну шесть лет.
+i: Quanto costano ___ scarpe? (эти) = queste %% Сколько стоят эти туфли?
+g: [Questo] è il mio passaporto, [questa] è la mia patente. %% Это мой паспорт, это мои права.
+o: Dov'è il nostro tavolo? = Где наш столик?
+t: Это мой чемодан. = Questa è la mia valigia / È la mia valigia
+== TEST
+c: ___ treno va a Pisa? | Questa | *Questo | Questi %% Этот поезд идёт в Пизу?
+c: ___ amici sono russi. | Miei | *I miei | Le mie %% Мои друзья русские.
+i: Quanto costa ___ maglietta? (эта) = questa %% Сколько стоит эта футболка?
+i: ___ marito è allergico. (мой) = Mio %% У моего мужа аллергия.
+t: Где наш багаж? = Dov'è il nostro bagaglio? / Dove sono i nostri bagagli? / Dove è il nostro bagaglio?
+t: Я бы хотел вот это. = Vorrei questo / Vorrei questa
+
+@id g-16
+@level A1
+@title L'ora e il tempo
+@ru Который час, дни и даты
+# Который час
+*Che ora è?* или *Che ore sono?* Ответ — во множественном числе: *Sono le tre.* Исключения: *È l'una. È mezzogiorno. È mezzanotte.*
+| | |
+| 8:00 | *Sono le otto.* |
+| 8:15 | *Sono le otto e un quarto.* |
+| 8:30 | *Sono le otto e mezza.* |
+| 8:45 | *Sono le nove meno un quarto.* |
+На вокзале — 24-часовой формат: *il treno delle diciotto e trenta*.
+# Во сколько, с… до…
+*a mezzogiorno, all'una, alle due; dalle nove alle sette; fino alle otto*.
+# Дни недели
+- Без предлога: *Arrivo lunedì* — «приеду в понедельник».
+- С артиклем — каждую неделю: *Il lunedì il museo è chiuso.*
+- *a* + месяц: *a luglio, ad agosto*. Дата: *il 5 maggio* (il cinque), но *il primo maggio*.
+! «Сегодня утром» — *stamattina*, «сегодня вечером» — *stasera*, «сегодня ночью» — *stanotte*.
+> A che ora è la colazione? — Dalle sette e mezza alle dieci. | Во сколько завтрак? — С половины восьмого до десяти.
+== EX
+c: Che ore sono? — ___ tre. | È le | *Sono le | Sono %% Который час? — Три часа.
+c: ___ l'una. | *È | Sono | Ha || Час — единственное число. %% Час дня.
+c: Il treno parte ___ sette e mezza. | le | *alle | dalle %% Поезд отправляется в половине восьмого.
+c: 8:30 — Sono le otto e ___ . | quarto | *mezza | trenta minuto
+c: Arriviamo ___ . (в понедельник) | in lunedì | a lunedì | *lunedì || День недели — без предлога. %% Мы приезжаем в понедельник.
+i: Il museo è aperto ___ nove alle sei. = dalle %% Музей открыт с девяти до шести.
+i: Il ristorante è aperto fino ___ undici. = alle %% Ресторан открыт до одиннадцати.
+i: Andiamo in Italia ___ agosto. = ad / in || Перед гласной *a → ad*. Можно и *in agosto*. %% Мы едем в Италию в августе.
+m: stamattina = сегодня утром ; stasera = сегодня вечером ; domani sera = завтра вечером ; dopodomani = послезавтра ; l'altro ieri = позавчера
+c: ___ lunedì il museo è chiuso. (каждый) | In | *Il | A %% По понедельникам музей закрыт.
+o: Vorrei un tavolo per stasera alle otto. = Я бы хотел столик на сегодня на восемь вечера.
+t: Во сколько завтрак? = A che ora è la colazione? / A che ora c'è la colazione?
+== TEST
+c: 9:45 — Sono le dieci ___ un quarto. | e | *meno | a
+c: Il treno arriva ___ una. | alle | *all' | al || *a + l'una = all'una*. %% Поезд прибывает в час.
+i: Che ora ___ ? = è %% Который час?
+i: Siamo aperti dalle otto ___ sette. = alle %% Мы открыты с восьми до семи.
+t: Мы уезжаем в субботу. = Partiamo sabato / Noi partiamo sabato
+t: Сейчас пять часов. = Sono le cinque / Adesso sono le cinque / Ora sono le cinque
+
+@id g-17
+@level A1
+@title Mi piace
+@ru «Мне нравится»
+Устроено ровно как испанское *me gusta*: глагол согласуется с тем, что нравится.
+- *Mi piace* + один предмет или действие: *Mi piace il gelato. Mi piace viaggiare.*
+- *Mi piacciono* + несколько: *Mi piacciono gli spaghetti.*
+# Кому
+| | |
+| мне | mi piace |
+| тебе | ti piace |
+| ему | gli piace |
+| ей / Вам | le piace / Le piace |
+| нам | ci piace |
+| вам | vi piace |
+| им | gli piace (loro) |
+Чтобы выделить: *A me piace, a mio marito no.* Имя — с *a*: *A Marco piace il caffè.*
+# Тоже / тоже нет
+*Mi piace. — Anche a me.* / *Non mi piace. — Neanche a me.*
+! Артикль обязателен: *Mi piace il vino*, а не *mi piace vino*.
+> Ti piace Roma? — Sì, moltissimo! | Тебе нравится Рим? — Да, очень!
+> Non mi piacciono le cipolle. | Я не люблю лук.
+== EX
+c: Mi ___ questo vino. | *piace | piacciono | piaccio %% Мне нравится это вино.
+c: Mi ___ le cozze. | piace | *piacciono | piacete %% Я люблю мидии.
+c: Mi ___ camminare. | *piace | piacciono | piacere || Действие — всегда *piace*. %% Мне нравится ходить пешком.
+c: ___ Anna piace il mare. | Alla | *Ad | Di || *A* перед гласной → *ad*. %% Анне нравится море.
+c: Signora, ___ piace la camera? | ti | vi | *Le || На *Lei* — *Le*. %% Госпожа, Вам нравится номер?
+i: Ci ___ gli gnocchi. {piacere} = piacciono %% Мы любим ньокки.
+i: Non mi ___ il pesce. {piacere} = piace %% Я не люблю рыбу.
+i: ___ piace l'Italia? — Sì, mi piace molto. (тебе) = Ti %% Тебе нравится Италия? — Да, очень.
+c: Mi piace il gelato. — ___ ! | Anche io | *Anche a me | Neanche a me || Раз *mi piace*, то и *a me*. %% Я люблю мороженое. — Я тоже!
+o: Non mi piace il formaggio. = Я не люблю сыр.
+t: Мне очень нравится Рим. = Mi piace molto Roma / Roma mi piace molto / Mi piace tanto Roma
+t: Нам нравится гостиница. = Ci piace l'albergo / L'albergo ci piace / Ci piace l'hotel
+== TEST
+c: Ti ___ i musei? | piace | *piacciono | piaci %% Тебе нравятся музеи?
+c: Mi piace ___ caffè italiano. | — | *il | un %% Мне нравится итальянский кофе.
+i: Ci ___ viaggiare in treno. {piacere} = piace %% Нам нравится путешествовать на поезде.
+i: Vi ___ queste scarpe? {piacere} = piacciono %% Вам нравятся эти туфли?
+t: Мне нравится эта сумка. = Mi piace questa borsa / Questa borsa mi piace
+t: Я не люблю помидоры. = Non mi piacciono i pomodori / I pomodori non mi piacciono

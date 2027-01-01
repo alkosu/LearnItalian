@@ -1,0 +1,596 @@
+{
+"version": 1,
+"units": [
+{
+"id": "g-01",
+"kind": "grammar",
+"level": "A1",
+"title": "Leggere e pronunciare",
+"titleRu": "Как читать по-итальянски",
+"file": "lessons/g-01.json"
+},
+{
+"id": "v-01",
+"kind": "vocab",
+"level": "A1",
+"title": "Saluti e cortesia",
+"titleRu": "Приветствия и вежливость",
+"file": "vocab/v-01.json",
+"n": 22
+},
+{
+"id": "g-02",
+"kind": "grammar",
+"level": "A1",
+"title": "Il verbo essere. Tu e Lei",
+"titleRu": "Глагол essere. «Ты» и «Вы»",
+"file": "lessons/g-02.json"
+},
+{
+"id": "v-02",
+"kind": "vocab",
+"level": "A1",
+"title": "I numeri",
+"titleRu": "Числа",
+"file": "vocab/v-02.json",
+"n": 29
+},
+{
+"id": "g-03",
+"kind": "grammar",
+"level": "A1",
+"title": "I nomi: genere e numero. Un, una",
+"titleRu": "Существительные. Un, una",
+"file": "lessons/g-03.json"
+},
+{
+"id": "v-04",
+"kind": "vocab",
+"level": "A1",
+"title": "Al bar",
+"titleRu": "В баре: кофе и завтрак",
+"file": "vocab/v-04.json",
+"n": 22
+},
+{
+"id": "s-01",
+"kind": "grammar",
+"level": "A1",
+"title": "Al bar",
+"titleRu": "Завтрак в баре",
+"file": "lessons/s-01.json"
+},
+{
+"id": "g-04",
+"kind": "grammar",
+"level": "A1",
+"title": "Gli articoli determinativi",
+"titleRu": "Определённый артикль: il, lo, la…",
+"file": "lessons/g-04.json"
+},
+{
+"id": "v-03",
+"kind": "vocab",
+"level": "A1",
+"title": "Paesi, lingue e documenti",
+"titleRu": "Страны, языки и документы",
+"file": "vocab/v-03.json",
+"n": 22
+},
+{
+"id": "g-05",
+"kind": "grammar",
+"level": "A1",
+"title": "Il verbo avere",
+"titleRu": "Глагол avere: «у меня есть»",
+"file": "lessons/g-05.json"
+},
+{
+"id": "v-13",
+"kind": "vocab",
+"level": "A1",
+"title": "In albergo",
+"titleRu": "В гостинице",
+"file": "vocab/v-13.json",
+"n": 22
+},
+{
+"id": "g-06",
+"kind": "grammar",
+"level": "A1",
+"title": "C'è e ci sono",
+"titleRu": "C'è / ci sono: «есть, имеется»",
+"file": "lessons/g-06.json"
+},
+{
+"id": "v-12",
+"kind": "vocab",
+"level": "A1",
+"title": "La città e le direzioni",
+"titleRu": "Город и дорога",
+"file": "vocab/v-12.json",
+"n": 22
+},
+{
+"id": "g-07",
+"kind": "grammar",
+"level": "A1",
+"title": "Presente: verbi in -are",
+"titleRu": "Настоящее время: глаголы на -are",
+"file": "lessons/g-07.json"
+},
+{
+"id": "v-08",
+"kind": "vocab",
+"level": "A1",
+"title": "Giorni, mesi e orari",
+"titleRu": "Дни, месяцы, время",
+"file": "vocab/v-08.json",
+"n": 28
+},
+{
+"id": "g-08",
+"kind": "grammar",
+"level": "A1",
+"title": "Presente: verbi in -ere e -ire",
+"titleRu": "Настоящее время: -ere и -ire",
+"file": "lessons/g-08.json"
+},
+{
+"id": "v-05",
+"kind": "vocab",
+"level": "A1",
+"title": "Al ristorante",
+"titleRu": "В ресторане",
+"file": "vocab/v-05.json",
+"n": 24
+},
+{
+"id": "g-09",
+"kind": "grammar",
+"level": "A1",
+"title": "Vorrei, posso, devo",
+"titleRu": "Вежливые просьбы: vorrei, posso, devo",
+"file": "lessons/g-09.json"
+},
+{
+"id": "v-06",
+"kind": "vocab",
+"level": "A1",
+"title": "Carne, pesce e verdura",
+"titleRu": "Мясо, рыба, овощи",
+"file": "vocab/v-06.json",
+"n": 25
+},
+{
+"id": "s-02",
+"kind": "grammar",
+"level": "A1",
+"title": "Al ristorante",
+"titleRu": "Ужин в ресторане",
+"file": "lessons/s-02.json"
+},
+{
+"id": "g-10",
+"kind": "grammar",
+"level": "A1",
+"title": "Gli aggettivi",
+"titleRu": "Прилагательные",
+"file": "lessons/g-10.json"
+},
+{
+"id": "v-25",
+"kind": "vocab",
+"level": "A1",
+"title": "Aggettivi e avverbi utili",
+"titleRu": "Полезные описания",
+"file": "vocab/v-25.json",
+"n": 25
+},
+{
+"id": "g-11",
+"kind": "grammar",
+"level": "A1",
+"title": "Andare, venire e le preposizioni di luogo",
+"titleRu": "Куда, где, откуда: a, in, da, di",
+"file": "lessons/g-11.json"
+},
+{
+"id": "v-09",
+"kind": "vocab",
+"level": "A1",
+"title": "In stazione",
+"titleRu": "На вокзале",
+"file": "vocab/v-09.json",
+"n": 23
+},
+{
+"id": "g-12",
+"kind": "grammar",
+"level": "A1",
+"title": "Le preposizioni articolate",
+"titleRu": "Предлог + артикль: al, del, nella…",
+"file": "lessons/g-12.json"
+},
+{
+"id": "v-11",
+"kind": "vocab",
+"level": "A1",
+"title": "Muoversi in città",
+"titleRu": "Городской транспорт",
+"file": "vocab/v-11.json",
+"n": 19
+},
+{
+"id": "s-03",
+"kind": "grammar",
+"level": "A1",
+"title": "In stazione",
+"titleRu": "Покупаем билет на поезд",
+"file": "lessons/s-03.json"
+},
+{
+"id": "g-13",
+"kind": "grammar",
+"level": "A1",
+"title": "Fare, stare, dare, dire, sapere, bere",
+"titleRu": "Самые нужные неправильные глаголы",
+"file": "lessons/g-13.json"
+},
+{
+"id": "v-14",
+"kind": "vocab",
+"level": "A1",
+"title": "La camera e il bagno",
+"titleRu": "В номере: вещи и ванная",
+"file": "vocab/v-14.json",
+"n": 22
+},
+{
+"id": "s-04",
+"kind": "grammar",
+"level": "A1",
+"title": "In albergo",
+"titleRu": "Заселяемся в гостиницу",
+"file": "lessons/s-04.json"
+},
+{
+"id": "g-14",
+"kind": "grammar",
+"level": "A1",
+"title": "Le domande",
+"titleRu": "Вопросы: dove, quando, quanto…",
+"file": "lessons/g-14.json"
+},
+{
+"id": "v-10",
+"kind": "vocab",
+"level": "A1",
+"title": "In aeroporto",
+"titleRu": "В аэропорту",
+"file": "vocab/v-10.json",
+"n": 19
+},
+{
+"id": "s-05",
+"kind": "grammar",
+"level": "A1",
+"title": "In aeroporto",
+"titleRu": "Аэропорт и потерянный багаж",
+"file": "lessons/s-05.json"
+},
+{
+"id": "g-15",
+"kind": "grammar",
+"level": "A1",
+"title": "Questo, quello. Mio, tuo, Suo",
+"titleRu": "Этот и тот. Мой, твой, Ваш",
+"file": "lessons/g-15.json"
+},
+{
+"id": "v-15",
+"kind": "vocab",
+"level": "A1",
+"title": "Negozi e soldi",
+"titleRu": "Магазины и деньги",
+"file": "vocab/v-15.json",
+"n": 23
+},
+{
+"id": "g-16",
+"kind": "grammar",
+"level": "A1",
+"title": "L'ora e il tempo",
+"titleRu": "Который час, дни и даты",
+"file": "lessons/g-16.json"
+},
+{
+"id": "v-18",
+"kind": "vocab",
+"level": "A1",
+"title": "Musei e monumenti",
+"titleRu": "Музеи и достопримечательности",
+"file": "vocab/v-18.json",
+"n": 21
+},
+{
+"id": "s-09",
+"kind": "grammar",
+"level": "A1",
+"title": "Musei e monumenti",
+"titleRu": "В музее",
+"file": "lessons/s-09.json"
+},
+{
+"id": "g-17",
+"kind": "grammar",
+"level": "A1",
+"title": "Mi piace",
+"titleRu": "«Мне нравится»",
+"file": "lessons/g-17.json"
+},
+{
+"id": "v-07",
+"kind": "vocab",
+"level": "A1",
+"title": "Frutta, gelato e bevande",
+"titleRu": "Фрукты, мороженое, напитки",
+"file": "vocab/v-07.json",
+"n": 22
+},
+{
+"id": "v-16",
+"kind": "vocab",
+"level": "A1",
+"title": "Vestiti e colori",
+"titleRu": "Одежда и цвета",
+"file": "vocab/v-16.json",
+"n": 23
+},
+{
+"id": "g-18",
+"kind": "grammar",
+"level": "A1",
+"title": "Lo prendo, mi aiuta? I pronomi",
+"titleRu": "«Беру его», «помогите мне»: местоимения",
+"file": "lessons/g-18.json"
+},
+{
+"id": "v-26",
+"kind": "vocab",
+"level": "A1",
+"title": "Falsi amici: italiano e spagnolo",
+"titleRu": "Ложные друзья: похоже на испанский, но нет",
+"file": "vocab/v-26.json",
+"n": 22
+},
+{
+"id": "s-07",
+"kind": "grammar",
+"level": "A1",
+"title": "Fare la spesa e lo shopping",
+"titleRu": "Рынок и магазин одежды",
+"file": "lessons/s-07.json"
+},
+{
+"id": "g-19",
+"kind": "grammar",
+"level": "A1",
+"title": "Passato prossimo con avere",
+"titleRu": "Прошедшее время с avere",
+"file": "lessons/g-19.json"
+},
+{
+"id": "v-24",
+"kind": "vocab",
+"level": "A1",
+"title": "La famiglia e le persone",
+"titleRu": "Семья и люди",
+"file": "vocab/v-24.json",
+"n": 21
+},
+{
+"id": "g-20",
+"kind": "grammar",
+"level": "A1",
+"title": "Passato prossimo con essere",
+"titleRu": "Прошедшее время с essere",
+"file": "lessons/g-20.json"
+},
+{
+"id": "v-19",
+"kind": "vocab",
+"level": "A1",
+"title": "Il mare e il tempo",
+"titleRu": "Море и погода",
+"file": "vocab/v-19.json",
+"n": 22
+},
+{
+"id": "g-21",
+"kind": "grammar",
+"level": "A1",
+"title": "L'imperativo: scusi, giri, prenda",
+"titleRu": "Повелительное: указания и просьбы",
+"file": "lessons/g-21.json"
+},
+{
+"id": "v-23",
+"kind": "vocab",
+"level": "A1",
+"title": "Cartelli e avvisi",
+"titleRu": "Вывески и объявления",
+"file": "vocab/v-23.json",
+"n": 21
+},
+{
+"id": "s-06",
+"kind": "grammar",
+"level": "A1",
+"title": "In giro per la città",
+"titleRu": "Спрашиваем дорогу и едем",
+"file": "lessons/s-06.json"
+},
+{
+"id": "g-22",
+"kind": "grammar",
+"level": "A1",
+"title": "I verbi riflessivi",
+"titleRu": "Возвратные глаголы: mi alzo, si chiama",
+"file": "lessons/g-22.json"
+},
+{
+"id": "v-17",
+"kind": "vocab",
+"level": "A1",
+"title": "Salute e farmacia",
+"titleRu": "Здоровье и аптека",
+"file": "vocab/v-17.json",
+"n": 22
+},
+{
+"id": "s-08",
+"kind": "grammar",
+"level": "A1",
+"title": "In farmacia e dal medico",
+"titleRu": "В аптеке и у врача",
+"file": "lessons/s-08.json"
+},
+{
+"id": "v-20",
+"kind": "vocab",
+"level": "A1",
+"title": "In macchina",
+"titleRu": "На машине",
+"file": "vocab/v-20.json",
+"n": 21
+},
+{
+"id": "s-10",
+"kind": "grammar",
+"level": "A1",
+"title": "Noleggiare una macchina",
+"titleRu": "Машина: прокат, парковка, заправка",
+"file": "lessons/s-10.json"
+},
+{
+"id": "v-21",
+"kind": "vocab",
+"level": "A1",
+"title": "Telefono e internet",
+"titleRu": "Телефон и интернет",
+"file": "vocab/v-21.json",
+"n": 16
+},
+{
+"id": "v-22",
+"kind": "vocab",
+"level": "A1",
+"title": "Problemi ed emergenze",
+"titleRu": "Проблемы и экстренные случаи",
+"file": "vocab/v-22.json",
+"n": 18
+},
+{
+"id": "s-11",
+"kind": "grammar",
+"level": "A1",
+"title": "Emergenze",
+"titleRu": "Если что-то случилось",
+"file": "lessons/s-11.json"
+}
+],
+"verbSets": {
+"viaggio": [
+"prenotare",
+"pagare",
+"prendere",
+"cercare",
+"arrivare",
+"partire",
+"scendere",
+"salire",
+"cambiare",
+"chiedere",
+"aspettare",
+"visitare",
+"noleggiare",
+"tornare"
+],
+"basic": [
+"essere",
+"avere",
+"parlare",
+"mangiare",
+"abitare",
+"prendere",
+"vedere",
+"dormire",
+"capire",
+"fare",
+"andare",
+"volere"
+],
+"irr": [
+"essere",
+"avere",
+"andare",
+"fare",
+"dare",
+"stare",
+"dire",
+"sapere",
+"potere",
+"volere",
+"dovere",
+"venire",
+"uscire",
+"bere",
+"rimanere",
+"salire",
+"scegliere",
+"tenere"
+],
+"isc": [
+"capire",
+"finire",
+"preferire",
+"spedire",
+"pulire"
+],
+"refl": [
+"chiamarsi",
+"svegliarsi",
+"alzarsi",
+"lavarsi",
+"vestirsi",
+"sedersi",
+"fermarsi",
+"riposarsi",
+"divertirsi",
+"sentirsi"
+],
+"essere": [
+"andare",
+"venire",
+"arrivare",
+"partire",
+"tornare",
+"entrare",
+"uscire",
+"salire",
+"scendere",
+"restare",
+"cadere",
+"nascere"
+]
+},
+"verbSetNames": {
+"viaggio": "В поездке",
+"basic": "Базовые",
+"irr": "Неправильные",
+"isc": "С -isc-",
+"refl": "Возвратные",
+"essere": "Passato с essere"
+}
+}

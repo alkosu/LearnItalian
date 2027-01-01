@@ -1,0 +1,406 @@
+@id g-01
+@level A1
+@title Leggere e pronunciare
+@ru Как читать по-итальянски
+Итальянский читается почти как пишется. Запомните несколько сочетаний — и сможете прочитать любую вывеску.
+# C и G
+| пишется | читается | пример |
+| ca, co, cu, che, chi | к | *casa, conto, chiesa* |
+| ce, ci | ч | *cena, ciao, cinema* |
+| ga, go, gu, ghe, ghi | г | *gatto, spaghetti* |
+| ge, gi | дж | *gelato, giorno* |
+| sce, sci | ш | *uscita, pesce* |
+| sca, sco, sche, schi | ск | *scarpe, bruschetta* |
+В *cia, cio, ciu, gia, gio, giu* буква *i* обычно не читается: *ciao* [чАо], *giorno* [джОрно].
+! Знаете испанский? *Ch* здесь — «к», а не «ч»: *chiave* [кьЯвэ]. А *ce, ci* — «ч»: *cento* [чЭнто].
+# GN, GLI, Z, H
+- *gn* — мягкое «нь», как испанское *ñ*: *bagno* [бАньо], *signora*.
+- *gli* — мягкое «ль»: *biglietto* [бильЕтто], *famiglia*.
+- *z* — «ц» или «дз»: *grazie* [грАцие], *zero* [дзЭро].
+- *h* не читается: *ho* [о], *hanno* [Анно].
+- *qu* — «ку»: *acqua* [Аккуа], *quanto*.
+# Двойные согласные
+Их тянут заметно дольше, и они меняют смысл: *nono* — девятый, *nonno* — дедушка; *casa* — дом, *cassa* — касса.
+# Ударение
+Чаще всего — на предпоследний слог: *stazióne, biglietto*. Если на последний, его обязательно пишут: *città, caffè, perché*.
+! Знак меняет слово: *e* — «и», *è* — «есть»; *la* — артикль, *là* — «там».
+> Un caffè e un bicchiere d'acqua, per favore. | Кофе и стакан воды, пожалуйста.
+> Dov'è il bagno? | Где туалет?
+== EX
+c: Как читается *ch* в слове *chiesa*? | *к | ч | ш || *Ch* перед *e, i* — всегда «к».
+c: Как читается *c* в слове *cena*? | к | *ч | с || *Ce, ci* — «ч».
+c: Как читается *sc* в слове *uscita*? | ск | *ш | сч || *Sce, sci* — «ш»: [ушИта].
+c: Как читается *gn* в слове *bagno*? | гн | *нь | дж || *Gn* = испанское *ñ*.
+c: Как читается *g* в слове *gelato*? | г | *дж | х || *Ge, gi* — «дж»: [джэлАто].
+c: В каком слове есть звук «к»? | ciao | *spaghetti e zucchini | cinema || В *zucchini* сочетание *chi* читается «ки».
+c: Какая буква не читается в *hotel*? | *h | t | l
+m: chiave = [кьЯвэ] ; cinque = [чИнкуэ] ; scarpe = [скАрпэ] ; pesce = [пЭшэ] ; signora = [синьОра]
+c: «Город» — это… | citta | *città | cittá || Ударение на последний слог пишется всегда, на *a* — знак наклонён влево: *à*.
+i: Il conto ___ (есть) sul tavolo. = è || *È* со знаком — глагол «есть», *e* без знака — «и». %% Счёт на столе.
+o: Dov'è il bagno? = Где туалет?
+== TEST
+c: Как читается *biglietto*? | [биглиЕтто] | *[бильЕтто] | [биджлиЕтто]
+c: Как читается *bruschetta*? | [брушЕтта] | *[брускЕтта] | [брусчЕтта] || *Sche* — «скэ».
+c: Как читается *giorno*? | *[джОрно] | [гиОрно] | [хОрно]
+c: «Кофе» — это… | *caffè | caffe | café || Двойная *f* и знак *è*.
+c: Где звук «ч»? | *arrivederci | chiuso | scala
+i: Vorrei un caffè ___ (и) un cornetto. = e %% Я бы хотел кофе и круассан.
+
+@id g-02
+@level A1
+@title Il verbo essere. Tu e Lei
+@ru Глагол essere. «Ты» и «Вы»
+= conj pres: essere
+# Когда нужен essere
+Это «быть, являться, находиться». В русском его пропускают, в итальянском — никогда.
+- Кто и откуда: *Sono Alessio. Siamo russi. Sono di Mosca.*
+- Какой: *La camera è bella.*
+- Где: *L'albergo è in centro.*
+- Состояние: *Sono stanco.*
+! Испанские *ser* и *estar* здесь сливаются в один глагол: *Madrid está en España* → *Madrid è in Spagna*; *estoy cansado* → *sono stanco*.
+Местоимение обычно опускают: *Sono russo* = «Я русский».
+# Tu или Lei
+С незнакомыми взрослыми говорите на *Lei* — глагол ставится как для «она»: *Lei è italiano?* — «Вы итальянец?». Это работает как испанское *usted*. К нескольким людям обращаются *voi*.
+> Scusi, Lei è la guida? | Извините, Вы гид?
+> Siete pronti? — Sì, siamo pronti. | Вы готовы? — Да, мы готовы.
+# «Нет»
+Отрицание — *non* перед глаголом: *Non sono italiano.* Вопрос — только интонацией: *È lontano?*
+== EX
+c: Io ___ russo. | *sono | è | sei %% Я русский.
+c: La camera ___ bella. | sono | *è | sei %% Номер красивый.
+c: Noi ___ in vacanza. | siete | *siamo | sono %% Мы в отпуске.
+c: Scusi, Lei ___ il cameriere? | sei | siete | *è || С *Lei* глагол как для «он/она». %% Извините, Вы официант?
+i: I biglietti ___ qui. {essere} = sono %% Билеты здесь.
+i: Voi ___ spagnoli? {essere} = siete %% Вы испанцы?
+i: Tu ___ stanco? {essere} = sei %% Ты устал?
+i: Il museo non ___ aperto. {essere} = è %% Музей не открыт.
+c: La stazione ___ in centro. | *è | sta | c'è || Местоположение — тоже *essere*. %% Вокзал в центре.
+o: Non siamo italiani. = Мы не итальянцы.
+t: Я из Москвы. = Sono di Mosca / Io sono di Mosca / Vengo da Mosca || Город происхождения: *essere di* + город.
+t: Мы не готовы. = Non siamo pronti / Noi non siamo pronti / Non siamo pronte
+m: sono stanco = я устал ; sei pronto? = ты готов? ; è lontano = это далеко ; siamo qui = мы здесь ; siete in ritardo = вы опаздываете
+== TEST
+c: Anna ___ in albergo. | *è | sei | sono %% Анна в гостинице.
+c: Signora, Lei ___ russa? | sei | *è | siete %% Госпожа, Вы русская?
+i: Io non ___ pronto. {essere} = sono %% Я не готов.
+i: Noi ___ di Mosca. {essere} = siamo %% Мы из Москвы.
+i: Dove ___ i bagni? {essere} = sono %% Где туалеты?
+t: Гостиница далеко. = L'albergo è lontano / L'hotel è lontano
+o: Scusi, è lontano il museo? = Извините, музей далеко?
+
+@id g-03
+@level A1
+@title I nomi: genere e numero. Un, una
+@ru Существительные. Un, una
+# Род
+- На *-o* — обычно мужской: *il treno, il tavolo*.
+- На *-a* — обычно женский: *la camera, la pizza*.
+- На *-e* — бывает и тот и другой: *il ristorante* (м.), *la stazione* (ж.). Слова на *-zione, -sione* — женские.
+# Множественное число
+Никакого *-s*! Меняется последняя гласная.
+| ед. ч. | мн. ч. | пример |
+| -o (м.) | -i | *un treno → due treni* |
+| -a (ж.) | -e | *una camera → due camere* |
+| -e (м. и ж.) | -i | *una notte → due notti* |
+Не меняются слова с ударением на конце и на согласную: *un caffè → due caffè, una città → due città, un bar → due bar*.
+! Чтобы сохранить звук «к» и «г», добавляется *h*: *un'amica → due amiche, un albergo → due alberghi*. Но: *un amico → due amici*.
+# Неопределённый артикль
+| | перед чем | пример |
+| un | м. р., обычно | *un caffè, un albergo* |
+| uno | м. р., перед *z, s + согласная, gn, ps* | *uno zaino, uno scontrino* |
+| una | ж. р., перед согласной | *una birra* |
+| un' | ж. р., перед гласной | *un'arancia* |
+> Vorrei un panino e una birra. | Я бы хотел бутерброд и пиво.
+> Due caffè e tre cornetti, per favore. | Два кофе и три круассана, пожалуйста.
+== EX
+c: Vorrei ___ birra. | un | *una | uno %% Я бы хотел пиво.
+c: Ho ___ zaino. | un | *uno | una || Перед *z* — *uno*. %% У меня рюкзак.
+c: C'è ___ albergo qui vicino? | *un | uno | un' || Мужской род перед гласной — *un* без апострофа. %% Здесь рядом есть гостиница?
+c: Mangio ___ arancia. | un | una | *un' || Женский род перед гласной — *un'*. %% Я ем апельсин.
+i: Un biglietto, due ___ . = biglietti || *-o → -i*. %% Один билет, два билета.
+i: Una camera, due ___ . = camere || *-a → -e*. %% Один номер, два номера.
+i: Una notte, tre ___ . = notti || *-e → -i*. %% Одна ночь, три ночи.
+i: Un caffè, due ___ . = caffè || Ударение на конце — слово не меняется. %% Один кофе, два кофе.
+i: Un albergo, due ___ . = alberghi || *H* сохраняет звук «г». %% Одна гостиница, две гостиницы.
+c: «Вокзал» — stazione — какого рода? | мужского | *женского || Все слова на *-zione* женские.
+g: Vorrei [un] cappuccino e [una] spremuta. %% Я бы хотел капучино и свежевыжатый сок.
+t: Два пива, пожалуйста. = Due birre, per favore / Due birre per piacere
+== TEST
+c: Mi serve ___ scontrino. | un | *uno | una || Перед *s + согласная* — *uno*. %% Мне нужен чек.
+c: due ___ | pizzas | *pizze | pizzi
+i: Un gelato, tre ___ . = gelati %% Одно мороженое, три мороженых.
+i: Una stazione, due ___ . = stazioni %% Один вокзал, два вокзала.
+i: Una città, due ___ . = città %% Один город, два города.
+g: C'è [un] bar e [una] farmacia. %% Есть бар и аптека.
+t: Один билет, пожалуйста. = Un biglietto, per favore / Un biglietto per piacere
+
+@id g-04
+@level A1
+@title Gli articoli determinativi
+@ru Определённый артикль: il, lo, la…
+Он похож на испанский *el/la*, но у мужского рода две формы — выбор зависит от первых букв следующего слова.
+| | ед. ч. | мн. ч. | перед чем |
+| м. | *il* treno | *i* treni | обычная согласная |
+| м. | *lo* zaino, *lo* scontrino | *gli* zaini, *gli* scontrini | z, s + согласная, gn, ps, y |
+| м. | *l'*albergo | *gli* alberghi | гласная |
+| ж. | *la* camera | *le* camere | согласная |
+| ж. | *l'*uscita | *le* uscite | гласная |
+# Когда ставить
+- О конкретном предмете: *Dov'è il bagno?*
+- О том, что любите или вообще: *Mi piace il gelato.*
+- Со странами: *l'Italia, la Spagna* (но с *in* — без артикля: *in Italia*).
+- С часами: *Sono le otto.*
+! Артикль смотрит на слово сразу после себя: *lo zaino*, но *il mio zaino*.
+> L'uscita è a destra. | Выход справа.
+> Gli scontrini sono sul tavolo. | Чеки на столе.
+== EX
+c: Dov'è ___ stazione? | il | *la | le %% Где вокзал?
+c: Dov'è ___ bagno? | *il | lo | la %% Где туалет?
+c: ___ zaino è pesante. | Il | *Lo | L' || Перед *z* — *lo*. %% Рюкзак тяжёлый.
+c: ___ albergo è in centro. | Il | Lo | *L' || Перед гласной — *l'*. %% Гостиница в центре.
+c: ___ uscita è lì. | *L' | La | Le %% Выход там.
+c: ___ spaghetti sono buoni. | I | Le | *Gli || *S + согласная* во мн. ч. — *gli*. %% Спагетти вкусные.
+i: il treno → ___ treni = i
+i: la camera → ___ camere = le
+i: l'albergo → ___ alberghi = gli || Перед гласной мужской род мн. ч. — *gli*.
+g: [Il] conto e [lo] scontrino, per favore. %% Счёт и чек, пожалуйста.
+m: il = panino ; lo = zucchero ; l' = acqua ; i = panini ; gli = amici
+t: Где выход? = Dov'è l'uscita? / Dove è l'uscita?
+== TEST
+c: ___ sciopero è domani. | Il | *Lo | La || *Sc* — это *s + согласная*. %% Забастовка завтра.
+c: ___ acqua è fredda. | La | Il | *L' %% Вода холодная.
+c: ___ turisti sono in piazza. | *I | Gli | Le %% Туристы на площади.
+i: lo zaino → ___ zaini = gli
+i: l'uscita → ___ uscite = le || Женский род во мн. ч. — всегда *le*.
+g: [La] colazione è inclusa, [il] parcheggio no. %% Завтрак включён, парковка нет.
+t: Где аптека? = Dov'è la farmacia? / Dove è la farmacia?
+
+@id g-05
+@level A1
+@title Il verbo avere
+@ru Глагол avere: «у меня есть»
+= conj pres: avere
+Буква *h* не читается: *ho* [о], *hanno* [Анно].
+# Что выражает
+- Обладание: *Ho una prenotazione.* — «У меня бронь».
+- Возраст: *Ho quarant'anni.* — «Мне сорок лет».
+- Состояния, где в русском «хочу», «мне»:
+| | |
+| *ho fame* | я голоден |
+| *ho sete* | я хочу пить |
+| *ho sonno* | я хочу спать |
+| *ho caldo / freddo* | мне жарко / холодно |
+| *ho fretta* | я спешу |
+| *ho bisogno di…* | мне нужно… |
+| *ho mal di testa* | у меня болит голова |
+! Логика та же, что у испанского *tener*: *tengo hambre* → *ho fame*. Но *haber* и *tener* здесь — один глагол *avere*.
+> Avete una camera libera? | У вас есть свободный номер?
+> Ho bisogno di aiuto. | Мне нужна помощь.
+== EX
+c: Io ___ una prenotazione. | *ho | ha | sono %% У меня бронь.
+c: Voi ___ un tavolo per due? | avere | *avete | hanno %% У вас есть столик на двоих?
+c: Noi ___ fame. | siamo | *abbiamo | avete || «Голоден» — *avere fame*, не *essere*. %% Мы голодны.
+c: Mio figlio ___ dieci anni. | è | *ha | fa || Возраст — *avere*. %% Моему сыну десять лет.
+i: Tu ___ la chiave? {avere} = hai %% У тебя ключ?
+i: Loro ___ due valigie. {avere} = hanno %% У них два чемодана.
+i: Scusi, Lei ___ una mappa? {avere} = ha %% Извините, у Вас есть карта?
+i: Io ho bisogno ___ un medico. = di || *Avere bisogno di*. %% Мне нужен врач.
+m: ho fame = я голоден ; ho sete = я хочу пить ; ho sonno = я хочу спать ; ho freddo = мне холодно ; ho fretta = я спешу
+t: У меня нет паспорта. = Non ho il passaporto / Non ho un passaporto / Io non ho il passaporto
+o: Avete una camera libera per stanotte? = У вас есть свободный номер на эту ночь?
+== TEST
+c: Noi ___ i biglietti. | siamo | hanno | *abbiamo %% У нас есть билеты.
+c: Io ___ sete. | *ho | sono | sto %% Я хочу пить.
+i: Voi ___ il wi-fi? {avere} = avete %% У вас есть вай-фай?
+i: Anna ___ mal di testa. {avere} = ha %% У Анны болит голова.
+t: Мне нужна помощь. = Ho bisogno di aiuto / Io ho bisogno di aiuto
+t: Мы спешим. = Abbiamo fretta / Noi abbiamo fretta
+
+@id g-06
+@level A1
+@title C'è e ci sono
+@ru C'è / ci sono: «есть, имеется»
+# Правило
+- *C'è* + один предмет: *C'è un bar qui vicino.*
+- *Ci sono* + несколько: *Ci sono due bar in piazza.*
+! Испанское *hay* не меняется, а здесь есть число: *hay dos bares* → *ci sono due bar*.
+# C'è или è
+| вопрос | итальянский |
+| есть ли вообще? | *C'è un bancomat?* |
+| где именно этот? | *Dov'è il bancomat?* |
+Отрицание: *Non c'è acqua calda. Non ci sono posti.*
+> Scusi, c'è una farmacia qui vicino? | Извините, здесь рядом есть аптека?
+> Mi dispiace, non ci sono camere libere. | К сожалению, свободных номеров нет.
+== EX
+c: ___ un supermercato qui vicino? | *C'è | Ci sono | È %% Здесь рядом есть супермаркет?
+c: ___ due treni per Roma. | C'è | *Ci sono | Sono %% Есть два поезда в Рим.
+c: Dov'___ la fermata? | c'è | *è | ci sono || Спрашиваем, где конкретная остановка. %% Где остановка?
+c: Non ___ acqua calda. | *c'è | è | ci sono %% Нет горячей воды.
+i: In camera ___ sono due letti. = ci %% В номере две кровати.
+i: Non ___ sono posti liberi. = ci %% Свободных мест нет.
+i: ___ un problema con il conto. (есть) = C'è || Одна проблема — *c'è*. %% Есть проблема со счётом.
+g: [C'è] un bancomat? — Sì, [è] in piazza. %% Есть банкомат? — Да, он на площади.
+c: ___ molti turisti in agosto. | C'è | È | *Ci sono %% В августе много туристов.
+o: Scusi, c'è un bancomat qui vicino? = Извините, здесь рядом есть банкомат?
+t: В номере нет полотенец. = In camera non ci sono asciugamani / Non ci sono asciugamani in camera / Nella camera non ci sono asciugamani
+== TEST
+c: ___ un treno diretto? | *C'è | Ci sono | È %% Есть прямой поезд?
+c: Oggi ___ lo sciopero. | è | *c'è | ci sono %% Сегодня забастовка.
+i: In piazza ___ sono tre ristoranti. = ci %% На площади три ресторана.
+g: Non [c'è] il sapone e non [ci] sono gli asciugamani. %% Нет мыла и нет полотенец.
+t: Здесь рядом есть аптека? = C'è una farmacia qui vicino? / C'è una farmacia vicino? / Qui vicino c'è una farmacia?
+
+@id g-07
+@level A1
+@title Presente: verbi in -are
+@ru Настоящее время: глаголы на -are
+@drill pres: parlare prenotare arrivare cercare pagare mangiare aspettare visitare abitare tornare
+Самая большая группа глаголов. Отбрасываем *-are* и добавляем окончание.
+= conj pres: parlare pagare mangiare
+# На что обратить внимание
+- У *noi* всегда *-iamo*: *parliamo, arriviamo*.
+- *-care, -gare*: перед *i* добавляется *h*: *cerchi, paghiamo*.
+- *-iare*: второе *i* не пишется: *mangi*, а не *mangii*.
+- В *loro* ударение на основу: *parlano* [пАрлано], *arrivano* [аррИвано].
+# Что выражает
+Настоящее время — ещё и ближайшее будущее: *Domani arriviamo a Roma.* — «Завтра мы приедем в Рим».
+> Parla inglese? | Вы говорите по-английски?
+> Aspettiamo l'autobus. | Мы ждём автобус.
+! *Aspettare* и *cercare* — без предлога: *aspetto il treno, cerco un albergo*.
+== EX
+c: Io ___ poco italiano. | parla | *parlo | parli %% Я мало говорю по-итальянски.
+c: Noi ___ la cena in contanti. | pagamo | *paghiamo | pagiamo || *H* сохраняет звук «г». %% Мы платим за ужин наличными.
+c: Scusi, Lei ___ inglese? | parli | *parla | parlate || *Lei* = форма «он/она». %% Извините, Вы говорите по-английски?
+i: Domani noi ___ a Roma. {arrivare} = arriviamo %% Завтра мы приедем в Рим.
+i: Io ___ un tavolo per stasera. {prenotare} = prenoto %% Я бронирую столик на вечер.
+i: Cosa ___ tu? {cercare} = cerchi || *-care* + *i* → *-chi*. %% Что ты ищешь?
+i: Loro ___ in Spagna. {abitare} = abitano %% Они живут в Испании.
+i: Voi ___ a casa domani? {tornare} = tornate %% Вы вернётесь домой завтра?
+i: Tu ___ la carne? {mangiare} = mangi %% Ты ешь мясо?
+c: Aspetto ___ treno. | per il | *il | al || *Aspettare* — без предлога. %% Я жду поезд.
+o: Cerchiamo un ristorante economico. = Мы ищем недорогой ресторан.
+t: Я не говорю по-итальянски. = Non parlo italiano / Io non parlo italiano
+== TEST
+c: Marco e Anna ___ il museo. | visita | *visitano | visitate %% Марко и Анна посещают музей.
+i: Io ___ con la carta. {pagare} = pago %% Я плачу картой.
+i: Noi ___ un albergo. {cercare} = cerchiamo %% Мы ищем гостиницу.
+i: Il treno ___ alle due. {arrivare} = arriva %% Поезд прибывает в два.
+t: Мы ждём такси. = Aspettiamo il taxi / Aspettiamo un taxi / Noi aspettiamo il taxi
+t: Вы говорите по-русски? (вежливо) = Parla russo? / Lei parla russo? / Scusi, parla russo?
+
+@id g-08
+@level A1
+@title Presente: verbi in -ere e -ire
+@ru Настоящее время: -ere и -ire
+@drill pres: prendere vedere chiudere scendere aprire partire dormire capire finire preferire sentire
+= conj pres: prendere partire capire
+# Три набора окончаний
+- *-ere*: *prendo, prendi, prende… prendono*.
+- *-ire*: почти так же, но *voi* на *-ite*: *partite*.
+- *-ire* со вставкой *-isc-*: *capire, finire, preferire, spedire, pulire*. Вставка есть везде, кроме *noi* и *voi*.
+Читается: *capisco* [капИско], но *capisci* [капИши].
+> Non capisco. | Я не понимаю.
+> Il treno parte alle nove. | Поезд отправляется в девять.
+> Prendo un caffè. | Я возьму кофе.
+! *Prendere* — главный глагол путешественника: *prendo un caffè* (закажу), *prendo il treno* (поеду), *prendo questo* (куплю).
+== EX
+c: Io ___ un caffè. | prende | *prendo | prendi %% Я возьму кофе.
+c: Scusi, non ___ . | capo | *capisco | capiso || *Capire* — со вставкой *-isc-*. %% Извините, я не понимаю.
+c: I negozi ___ alle otto. | chiudano | *chiudono | chiudiamo %% Магазины закрываются в восемь.
+i: Il museo ___ alle nove. {aprire} = apre %% Музей открывается в девять.
+i: A che ora ___ il treno? {partire} = parte %% Во сколько отправляется поезд?
+i: Noi ___ il treno. {prendere} = prendiamo %% Мы едем на поезде.
+i: Tu ___ la carne o il pesce? {preferire} = preferisci %% Ты предпочитаешь мясо или рыбу?
+i: Lei ___ alla prossima? {scendere} = scende %% Вы выходите на следующей?
+i: I bambini ___ . {dormire} = dormono %% Дети спят.
+c: Voi ___ l'italiano? | capiscite | *capite | capete || У *noi* и *voi* вставки нет. %% Вы понимаете по-итальянски?
+o: A che ora chiude il museo? = Во сколько закрывается музей?
+t: Мы не понимаем. = Non capiamo / Noi non capiamo
+== TEST
+c: Loro ___ domani. | parte | *partono | partano %% Они уезжают завтра.
+i: Io ___ il vino bianco. {preferire} = preferisco %% Я предпочитаю белое вино.
+i: La farmacia ___ alle sette. {chiudere} = chiude %% Аптека закрывается в семь.
+i: Voi ___ un dolce? {prendere} = prendete %% Вы возьмёте десерт?
+t: Я выхожу на следующей. = Scendo alla prossima / Io scendo alla prossima
+t: Во сколько открывается музей? = A che ora apre il museo?
+
+@id g-09
+@level A1
+@title Vorrei, posso, devo
+@ru Вежливые просьбы: vorrei, posso, devo
+@drill pres: volere potere dovere
+# Vorrei — «я бы хотел»
+Главное слово поездки. *Voglio* («хочу») в баре звучит резко, *vorrei* — вежливо.
+- + предмет: *Vorrei un caffè.*
+- + инфинитив: *Vorrei prenotare una camera.*
+Для «мы» — *vorremmo*: *Vorremmo un tavolo.*
+# Три модальных глагола
+= conj pres: volere potere dovere
+После них — сразу инфинитив, без предлога: *Posso entrare? Devo scendere.*
+| что нужно | фраза |
+| попросить разрешения | *Posso provare?* — Можно примерить? |
+| попросить о помощи | *Può aiutarmi?* — Можете мне помочь? |
+| сказать, что надо | *Devo cambiare treno.* — Мне нужно пересесть. |
+! *Dovere* — «быть должным», как испанское *tener que*: *tengo que pagar* → *devo pagare*.
+> Può chiamare un taxi, per favore? | Можете вызвать такси, пожалуйста?
+> Possiamo pagare con la carta? | Мы можем заплатить картой?
+== EX
+c: ___ un caffè, per favore. | Posso | *Vorrei | Devo %% Я бы хотел кофе, пожалуйста.
+c: Scusi, ___ entrare? | *posso | vuole | deve %% Извините, можно войти?
+c: Scusi, ___ ripetere? | puoi | *può | posso || Просим на *Lei*. %% Извините, можете повторить?
+c: Devo ___ il treno. | prendo | di prendere | *prendere || После модального — инфинитив без предлога. %% Мне нужно сесть на поезд.
+i: Noi ___ pagare con la carta? {potere} = possiamo %% Мы можем заплатить картой?
+i: Io ___ scendere qui. {dovere} = devo %% Мне нужно выйти здесь.
+i: Voi cosa ___ bere? {volere} = volete %% Что вы хотите пить?
+i: Dove ___ cambiare noi? {dovere} = dobbiamo %% Где нам пересаживаться?
+i: Tu ___ un gelato? {volere} = vuoi %% Хочешь мороженое?
+o: Vorrei prenotare una camera per due notti. = Я бы хотел забронировать номер на две ночи.
+t: Можно заплатить картой? = Posso pagare con la carta? / Possiamo pagare con la carta? / Si può pagare con la carta? / Posso pagare con carta?
+t: Я бы хотел стакан воды. = Vorrei un bicchiere d'acqua / Vorrei un bicchiere di acqua
+== TEST
+c: Scusi, ___ aiutarmi? | vuoi | *può | devo %% Извините, можете мне помочь?
+c: Noi ___ un tavolo per quattro. | vorrei | *vorremmo | vorrebbe %% Мы бы хотели столик на четверых.
+i: Loro ___ partire domani. {dovere} = devono %% Им нужно уехать завтра.
+i: Io ___ vedere la camera? {potere} = posso %% Можно мне посмотреть номер?
+t: Мне нужно пересесть? (сделать пересадку) = Devo cambiare? / Devo cambiare treno? / Devo fare un cambio?
+t: Я бы хотел забронировать столик. = Vorrei prenotare un tavolo / Io vorrei prenotare un tavolo
+
+@id g-10
+@level A1
+@title Gli aggettivi
+@ru Прилагательные
+# Согласование
+| | ед. ч. | мн. ч. |
+| м. на -o | *nuovo* | *nuovi* |
+| ж. на -a | *nuova* | *nuove* |
+| на -e (м. и ж.) | *grande* | *grandi* |
+Окончания прилагательного и существительного могут не совпадать: *la stazione nuova, il mare grande*.
+# Где стоит
+Обычно после существительного: *vino rosso, acqua calda, una camera tranquilla*. Короткие частые слова — чаще перед ним: *bello, buono, grande, piccolo, nuovo, vecchio*: *un piccolo problema*.
+Перед существительным *buono* и *bello* меняются: *buon vino, bel mare, bella vista*.
+# Усилить
+- *molto* — очень: *molto caro*; *troppo* — слишком.
+- *-issimo*: *buonissimo, bellissima*.
+! Со словом «очень» *molto* не меняется: *La pizza è molto buona.*
+> La camera è piccola ma pulita. | Номер маленький, но чистый.
+> Era tutto buonissimo! | Всё было очень вкусно!
+== EX
+c: La camera è ___ . | pulito | *pulita | pulite %% Номер чистый.
+c: I musei sono ___ . | chiuso | chiuse | *chiusi %% Музеи закрыты.
+c: un bicchiere di vino ___ | rossa | *rosso | rossi %% бокал красного вина
+c: Le scarpe sono ___ . | *comode | comodi | comoda %% Туфли удобные.
+i: La doccia è ___ . {freddo} = fredda %% Душ холодный.
+i: Gli spaghetti sono ___ ! {buono} = buoni %% Спагетти вкусные!
+i: Le camere sono ___ . {grande} = grandi || На *-e* → *-i* в обоих родах. %% Номера большие.
+i: L'acqua è ___ . {caldo} = calda || *Acqua* — женского рода. %% Вода горячая.
+c: La pizza è ___ buona. | molta | *molto | molti || Наречие *molto* не меняется. %% Пицца очень вкусная.
+o: Vorrei una camera tranquilla. = Я бы хотел тихий номер.
+t: Это слишком дорого. = È troppo caro / È troppo cara / Questo è troppo caro
+m: caro = economico ; aperto = chiuso ; grande = piccolo ; caldo = freddo ; pulito = sporco || Пары антонимов.
+== TEST
+c: I biglietti sono ___ . | cara | care | *cari %% Билеты дорогие.
+c: Roma è una città ___ . | antico | *antica | antiche %% Рим — древний город.
+i: Il mare è ___ . {bello, «очень» в одно слово} = bellissimo %% Море прекрасное.
+i: Le spiagge sono ___ . {pulito} = pulite %% Пляжи чистые.
+t: Гостиница очень хорошая. = L'albergo è molto buono / L'hotel è molto buono / L'albergo è molto bello / L'albergo è buonissimo
+t: Номер маленький. = La camera è piccola / La stanza è piccola

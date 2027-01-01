@@ -1,0 +1,199 @@
+@id g-18
+@level A1
+@title Lo prendo, mi aiuta? I pronomi
+@ru «Беру его», «помогите мне»: местоимения
+# Lo, la, li, le
+Заменяют названный предмет и стоят перед глаголом: *Il vestito? Lo prendo.*
+| | ед. ч. | мн. ч. |
+| м. | lo | li |
+| ж. | la | le |
+Перед гласной — *l'*: *L'aspetto qui.*
+! Почти как в испанском, но «их» — *li / le*, а не *los / las*: *los compro* → *li compro*.
+# Mi, ti, ci, vi
+«Меня, мне; тебя, тебе; нас, нам; вас, вам»: *Mi sente? Ci porta il conto?* Вежливо «Вам»: *Le*, «Вас»: *La*.
+# С инфинитивом
+Местоимение можно приклеить к концу или поставить перед модальным глаголом: *Può aiutarmi? = Mi può aiutare?* *Posso provarlo? = Lo posso provare?*
+# Ne
+При количестве — «этого»: *Quanti ne vuole? — Ne prendo due.*
+> Mi porta il menù, per favore? | Принесите мне меню, пожалуйста.
+> Queste scarpe mi piacciono, le prendo. | Эти туфли мне нравятся, беру их.
+== EX
+c: Il cappello? ___ prendo. | La | *Lo | Li %% Шляпа? Беру её.
+c: La borsa? ___ prendo. | *La | Lo | Le %% Сумка? Беру её.
+c: Le cartoline? ___ compro tutte. | Li | La | *Le %% Открытки? Покупаю их все.
+c: Mi piacciono questi pantaloni, ___ prendo. | lo | *li | le %% Мне нравятся эти брюки, беру их.
+c: ___ porta il conto, per favore? (нам) | *Ci | Vi | Ne %% Принесёте нам счёт, пожалуйста?
+i: Può aiutar___ ? (мне) = mi || *aiutar(e) + mi*. %% Можете мне помочь?
+i: Posso provar___ ? (il vestito) = lo %% Можно его примерить?
+i: Non ___ sento bene. (тебя) = ti %% Я плохо тебя слышу.
+c: Quanti panini? — ___ prendo due. | Li | *Ne | Lo || С числом — *ne*. %% Сколько бутербродов? — Возьму два.
+o: Mi può chiamare un taxi? = Можете вызвать мне такси?
+o: Ci porta una bottiglia d'acqua? = Принесёте нам бутылку воды?
+t: Мне нравится, беру (его). = Mi piace, lo prendo / Mi piace lo prendo
+== TEST
+c: Il menù? Ecco___ . | *lo | la | li || *Ecco* тоже присоединяет местоимение: *eccolo*. %% Меню? Вот оно.
+c: I biglietti? ___ ho io. | Lo | *Li | Le %% Билеты? Они у меня.
+i: ___ porta il menù, per favore? (мне) = Mi %% Принесёте мне меню, пожалуйста?
+i: Questa maglietta è bella, ___ prendo. = la %% Эта футболка красивая, беру.
+t: Можете мне помочь? (вежливо) = Può aiutarmi? / Mi può aiutare? / Mi aiuta?
+t: Принесёте нам счёт? = Ci porta il conto? / Ci può portare il conto? / Può portarci il conto?
+
+@id g-19
+@level A1
+@title Passato prossimo con avere
+@ru Прошедшее время с avere
+@drill pp: prenotare pagare mangiare perdere prendere vedere fare lasciare dimenticare capire ordinare
+# Как образуется
+*Avere* в настоящем + причастие: *ho prenotato* — «я забронировал».
+| инфинитив | причастие | пример |
+| -are | -ato | *prenotare → prenotato* |
+| -ere | -uto | *ricevere → ricevuto* |
+| -ire | -ito | *capire → capito* |
+= conj pp: prenotare
+# Неправильные причастия
+| | | | |
+| fare | *fatto* | prendere | *preso* |
+| vedere | *visto* | perdere | *perso* |
+| dire | *detto* | mettere | *messo* |
+| chiedere | *chiesto* | scrivere | *scritto* |
+| aprire | *aperto* | chiudere | *chiuso* |
+| bere | *bevuto* | leggere | *letto* |
+Отрицание — перед вспомогательным глаголом: *Non ho capito.*
+! По форме это испанское *he reservado*, но в разговоре *passato prossimo* заменяет и *reservé*: *Ieri ho prenotato* — «Вчера забронировал».
+> Ho prenotato una camera a nome Ivanov. | Я забронировал номер на имя Иванов.
+> Abbiamo perso il treno! | Мы опоздали на поезд!
+== EX
+c: Io ___ una camera. | sono prenotato | *ho prenotato | ho prenotare %% Я забронировал номер.
+c: Scusi, non ho ___ . | capisco | *capito | caputo %% Извините, я не понял.
+c: Noi abbiamo ___ il treno. | perdere | *perso | perdato || *Perdere → perso*. %% Мы опоздали на поезд.
+i: Io ho ___ la chiave in camera. {lasciare} = lasciato %% Я оставил ключ в номере.
+i: Ieri noi abbiamo ___ il Colosseo. {vedere} = visto / veduto %% Вчера мы видели Колизей.
+i: Voi cosa avete ___ ? {ordinare} = ordinato %% Что вы заказали?
+i: Io ___ il biglietto. {fare} = ho fatto %% Я купил билет.
+i: Loro ___ il conto. {chiedere} = hanno chiesto %% Они попросили счёт.
+c: Noi non ___ ancora pagato. | siamo | *abbiamo | hanno || У *pagare* вспомогательный — *avere*, «Ещё не» — *non … ancora*. %% Мы ещё не заплатили.
+m: fare = fatto ; prendere = preso ; vedere = visto ; dire = detto ; aprire = aperto
+o: Ho dimenticato il caricabatterie in albergo. = Я забыл зарядку в гостинице.
+t: Я потерял паспорт. = Ho perso il passaporto / Ho perso il mio passaporto / Io ho perso il passaporto
+== TEST
+c: Anna ha ___ un caffè. | prenduto | *preso | prendato %% Анна взяла кофе.
+i: Noi ___ bene. {mangiare} = abbiamo mangiato %% Мы хорошо поели.
+i: Tu ___ la password? {scrivere} = hai scritto %% Ты записал пароль?
+i: Io non ___ . {capire} = ho capito %% Я не понял.
+t: Мы забронировали столик. = Abbiamo prenotato un tavolo / Noi abbiamo prenotato un tavolo / Abbiamo prenotato il tavolo
+t: Вы уже заплатили? (вежливо, одному) = Ha già pagato? / Lei ha già pagato?
+
+@id g-20
+@level A1
+@title Passato prossimo con essere
+@ru Прошедшее время с essere
+@drill pp: andare venire arrivare partire tornare uscire entrare restare salire scendere
+# Какие глаголы
+Движение из точки в точку и изменение состояния: *andare, venire, arrivare, partire, tornare, entrare, uscire, salire, scendere, restare, stare, essere, nascere, piacere* — и все возвратные.
+# Причастие меняется
+= conj pp: andare
+Мужчина: *sono arrivato*, женщина: *sono arrivata*; группа: *siamo arrivati*, только женщины: *siamo arrivate*.
+! В испанском всегда *haber*: *he llegado*. Здесь — *sono arrivato*.
+# Особые причастия
+*venire → venuto, scendere → sceso, nascere → nato, rimanere → rimasto, essere/stare → stato*. *Sono stato a Roma* — «Я был в Риме».
+# Слова-спутники
+*ieri, stamattina, due giorni fa* (два дня назад), *già* (уже), *mai* (никогда).
+> Siamo arrivati ieri sera. | Мы приехали вчера вечером.
+> È mai stata a Venezia? | Вы когда-нибудь были в Венеции? (к женщине)
+== EX
+c: Noi ___ ieri. | abbiamo arrivato | *siamo arrivati | siamo arrivato %% Мы приехали вчера.
+c: Anna ___ al museo. | ha andata | è andato | *è andata %% Анна пошла в музей.
+c: Il treno ___ già partito. | ha | *è | sta %% Поезд уже ушёл.
+c: Ieri noi ___ una pizza. | siamo mangiati | *abbiamo mangiato | siamo mangiato || *Mangiare* — не движение, значит *avere*. %% Вчера мы ели пиццу.
+i: Il mio bagaglio non è ___ . {arrivare} = arrivato %% Мой багаж не прибыл.
+i: Mia moglie è ___ in albergo. {tornare} = tornata %% Моя жена вернулась в гостиницу.
+i: I ragazzi sono ___ . {uscire} = usciti %% Ребята вышли.
+i: Non sono mai ___ in Italia. {essere, говорит мужчина} = stato %% Я никогда не был в Италии.
+i: Loro ___ a piedi. {venire} = sono venuti / sono venute %% Они пришли пешком.
+g: [Siamo] andati al mare e [abbiamo] mangiato il pesce. %% Мы ездили на море и ели рыбу.
+o: Siamo arrivati due giorni fa. = Мы приехали два дня назад.
+t: Мы были в Риме. = Siamo stati a Roma / Noi siamo stati a Roma / Siamo state a Roma
+== TEST
+c: Maria ___ ieri. | è partito | *è partita | ha partito %% Мария уехала вчера.
+c: Noi ___ il treno delle nove. | siamo presi | siamo preso | *abbiamo preso %% Мы сели на девятичасовой поезд.
+i: L'autobus è già ___ . {partire} = partito %% Автобус уже ушёл.
+i: Le ragazze sono ___ al bar. {andare} = andate %% Девушки пошли в бар.
+g: [Ho] perso la chiave e [sono] tornato in albergo. %% Я потерял ключ и вернулся в гостиницу.
+t: Поезд уже ушёл? = Il treno è già partito? / È già partito il treno?
+
+@id g-21
+@level A1
+@title L'imperativo: scusi, giri, prenda
+@ru Повелительное: указания и просьбы
+@drill imp: girare prendere scusare aspettare andare fare dire scendere seguire venire chiamare
+Вам будут объяснять дорогу — нужно узнавать формы на *Lei*. В ответ вы сами скажете *scusi* и *mi dica*.
+= conj imp: girare prendere seguire
+# Как понять вежливую форму
+- *-are* → *-i*: *giri, scusi, aspetti, guardi*.
+- *-ere, -ire* → *-a*: *prenda, scenda, senta, segua*.
+! Буквы «меняются местами», как в испанском: *gire, tome* → *giri, prenda*.
+# Неправильные на Lei
+*andare → vada, fare → faccia, dire → dica, venire → venga, dare → dia, avere → abbia (pazienza), stare → stia*.
+# На «ты»
+*gira, prendi, senti, scusa; vai, fai, dai, di'*. Запрет на «ты» — *non* + инфинитив: *Non entrare!* На *Lei* — *non* + та же форма: *Non si preoccupi.*
+# Местоимения
+На *Lei* — впереди: *Mi dica. Si accomodi.* На «ты» — приклеиваются: *Dimmi. Aspettami!*
+> Vada dritto, poi giri a destra. | Идите прямо, потом поверните направо.
+> Prenda la prima strada a sinistra. | Сверните на первую улицу налево.
+== EX
+c: ___ , dov'è il museo? (на Lei) | Scusa | *Scusi | Scusate %% Извините, где музей?
+c: Signore, ___ a destra. | gira | *giri | girate %% Поверните направо.
+c: ___ sempre dritto, signora. | Vai | Va | *Vada %% Идите всё время прямо.
+c: ___ l'autobus numero cinque. (на Lei) | Prendi | *Prenda | Prende %% Садитесь на автобус номер пять.
+i: ___ alla terza fermata. {scendere, Lei} = Scenda %% Выходите на третьей остановке.
+i: ___ un momento, per favore. {aspettare, Lei} = Aspetti %% Подождите минутку, пожалуйста.
+i: Mi ___ ! {dire, Lei} = dica %% Слушаю Вас!
+i: Marco, ___ , è tardi! {venire, tu} = vieni %% Марко, иди сюда, уже поздно!
+c: Marco, non ___ il telefono! | dimentichi | *dimenticare | dimentica || Запрет на «ты»: *non* + инфинитив. %% Марко, не забудь телефон!
+m: Si accomodi = Проходите, садитесь ; Mi dica = Слушаю Вас ; Non si preoccupi = Не беспокойтесь ; Abbia pazienza = Потерпите ; Stia attento = Будьте осторожны
+o: Vada dritto e poi giri a sinistra. = Идите прямо, а потом поверните налево.
+t: Извините, где туалет? = Scusi, dov'è il bagno? / Scusi, dove è il bagno? / Scusi, dov'è la toilette?
+== TEST
+c: Signora, ___ questa strada. | segui | *segua | segue %% Идите по этой улице.
+c: ___ attento, signore! | Stai | *Stia | Sta %% Будьте осторожны!
+i: ___ la seconda a destra. {prendere, Lei} = Prenda %% Сверните на вторую направо.
+i: Mi ___ una foto, per favore! {fare, Lei} = faccia %% Сфотографируйте меня, пожалуйста!
+i: Al semaforo ___ a sinistra. {girare, Lei} = giri %% На светофоре поверните налево.
+t: Идите прямо. (вежливо) = Vada dritto / Vada sempre dritto / Vada diritto
+
+@id g-22
+@level A1
+@title I verbi riflessivi
+@ru Возвратные глаголы: mi alzo, si chiama
+@drill pres: chiamarsi alzarsi svegliarsi fermarsi sentirsi riposarsi sedersi
+= conj pres: chiamarsi sentirsi
+# Как устроены
+Местоимение *mi, ti, si, ci, vi, si* стоит перед глаголом: *mi sveglio alle sette*. В инфинитиве приклеивается: *svegliarsi*. После модального: *Devo svegliarmi presto* или *Mi devo svegliare presto*.
+# Полезные в поездке
+*chiamarsi* — зваться, *svegliarsi* — просыпаться, *alzarsi* — вставать, *fermarsi* — останавливаться, *sedersi* — садиться, *riposarsi* — отдыхать, *sentirsi* — чувствовать себя, *perdersi* — заблудиться.
+# Прошедшее — всегда с essere
+*Mi sono perso.* (мужчина) / *Mi sono persa.* (женщина) / *Ci siamo persi.*
+# Безличное si
+«Люди, все»: *Come si dice? Dove si paga? Qui si mangia bene.* Как испанское *se dice, se paga*.
+> Mi sento male, ho bisogno di un medico. | Мне плохо, мне нужен врач.
+> Questo treno si ferma a Bologna? | Этот поезд останавливается в Болонье?
+== EX
+c: Come ___ chiama? (на Lei) | ti | *si | vi %% Как Вас зовут?
+c: Io ___ chiamo Alessio. | *mi | si | ti %% Меня зовут Алессио.
+c: Il treno ___ ferma a Pisa. | ci | mi | *si %% Поезд останавливается в Пизе.
+c: Scusi, mi ___ perso. | ho | *sono | è || Возвратные — с *essere*. %% Извините, я заблудился.
+i: Noi ___ svegliamo alle sette. = ci %% Мы просыпаемся в семь.
+i: Io ___ male. {sentirsi} = mi sento %% Мне плохо.
+i: Voi a che ora ___ ? {alzarsi} = vi alzate %% Во сколько вы встаёте?
+i: Dove ___ paga? = si || Безличное: «где платят». %% Где платить?
+i: Devo riposar___ un po'. (я) = mi %% Мне нужно немного отдохнуть.
+i: Ci siamo ___ in centro! {perdere, группа} = persi / perse %% Мы заблудились в центре!
+o: Qui si mangia molto bene. = Здесь очень хорошо кормят.
+t: Как это пишется? = Come si scrive? / Come si scrive questo?
+== TEST
+c: Noi ci ___ bene qui. | sente | *sentiamo | sentite %% Нам здесь хорошо.
+c: Mia moglie ___ persa. | si ha | *si è | è si %% Моя жена заблудилась.
+i: Domani io ___ alle sei. {svegliarsi} = mi sveglio %% Завтра я просыпаюсь в шесть.
+i: Come ___ dice «счёт» in italiano? = si %% Как сказать «счёт» по-итальянски?
+t: Мне плохо. = Mi sento male / Sto male / Io mi sento male
+t: Меня зовут Анна. = Mi chiamo Anna / Io mi chiamo Anna / Il mio nome è Anna

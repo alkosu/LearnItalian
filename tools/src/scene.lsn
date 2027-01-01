@@ -1,0 +1,372 @@
+@id s-01
+@level A1
+@title Al bar
+@ru Завтрак в баре
+Итальянцы пьют кофе у стойки: быстро и дешевле, чем за столиком. Во многих барах сначала платят на кассе (*alla cassa*), а потом с чеком (*lo scontrino*) идут к стойке. Просто *caffè* — это эспрессо.
+# Диалог
+> — Buongiorno! Mi dica. | — Добрый день! Слушаю Вас.
+> — Buongiorno. Un cappuccino e un cornetto, per favore. | — Добрый день. Капучино и круассан, пожалуйста.
+> — Alla crema o vuoto? | — С кремом или пустой?
+> — Alla crema, grazie. Avete anche la spremuta? | — С кремом, спасибо. А свежевыжатый сок есть?
+> — Certo. Al banco o al tavolo? | — Конечно. У стойки или за столиком?
+> — Al banco. Quant'è? | — У стойки. Сколько с меня?
+> — Sono cinque euro e cinquanta. | — Пять евро пятьдесят.
+> — Ecco a Lei. | — Вот, пожалуйста.
+== EX
+c: Бармен спрашивает: «Mi dica». Это значит… | Скажите мне правду | *Слушаю Вас | До свидания
+c: Вы хотите эспрессо. Что сказать? | Un espresso lungo | *Un caffè, per favore | Un latte || *Un latte* — это просто стакан молока!
+c: «Al banco o al tavolo?» — это вопрос о том… | картой или наличными | *у стойки или за столиком | здесь или с собой
+c: Как спросить, сколько платить? | *Quant'è? | Chi è? | Dov'è?
+i: Due caffè da ___ via. = portare %% Два кофе с собой.
+o: Un cappuccino e un cornetto, per favore. = Капучино и круассан, пожалуйста.
+t: Я бы хотел чай с лимоном. = Vorrei un tè al limone / Vorrei un tè con limone / Vorrei un tè con il limone
+m: Mi dica = Слушаю Вас ; Quant'è? = Сколько с меня? ; Ecco a Lei = Вот, пожалуйста ; da portare via = с собой ; Altro? = Что-то ещё?
+== TEST
+c: «Desidera altro?» — ваш ответ, если всё: | *No, grazie. Basta così. | Sì, sono altro. | Prego.
+c: Где во многих барах платят? | al tavolo | *alla cassa | al binario
+i: Sono tre euro e ___ . (50) = cinquanta %% Три евро пятьдесят.
+t: Сколько с меня? = Quant'è? / Quanto è? / Quanto pago? / Quanto le devo?
+o: Avete anche la spremuta d'arancia? = А апельсиновый фреш у вас есть?
+
+@id s-02
+@level A1
+@title Al ristorante
+@ru Ужин в ресторане
+Ужинают обычно после 19:30–20:00. В счёте может быть *coperto* — плата за сервировку и хлеб, это не ошибка. Брать все блюда подряд не обязательно: можно только *primo* или только *secondo*.
+# Диалог
+> — Buonasera, avete un tavolo per due? | — Добрый вечер, у вас есть столик на двоих?
+> — Avete prenotato? | — Вы бронировали?
+> — No, non abbiamo prenotato. | — Нет, не бронировали.
+> — Va bene, accomodatevi. Da bere? | — Хорошо, присаживайтесь. Что будете пить?
+> — Una bottiglia d'acqua frizzante e mezzo litro di vino bianco. | — Бутылку воды с газом и пол-литра белого вина.
+> — E da mangiare? | — А из еды?
+> — Per me gli spaghetti alle vongole. Lei prende il pollo. | — Мне спагетти с вонголе. Она возьмёт курицу.
+> — Come contorno? | — На гарнир?
+> — Un'insalata mista. Mia moglie è allergica alle noci. | — Овощной салат. У моей жены аллергия на орехи.
+> — Nessun problema. | — Без проблем.
+> — Scusi, ci porta il conto, per favore? | — Извините, принесите нам счёт, пожалуйста.
+== EX
+c: «Da bere?» — официант спрашивает… | что будете есть | *что будете пить | нужен ли счёт
+c: *Il primo* — это… | закуска | *паста, ризотто или суп | десерт
+c: *Coperto* в счёте — это… | чаевые официанту | *плата за сервировку | налог на туристов
+c: Как сказать про аллергию (говорит женщина)? | Sono allergico | *Sono allergica | Ho allergica
+i: Per ___ la pizza margherita. (мне) = me %% Мне пиццу «Маргарита».
+i: Ci ___ il conto, per favore? {portare} = porta %% Принесёте нам счёт, пожалуйста?
+i: Cosa ci ___ ? {consigliare, Lei} = consiglia %% Что Вы нам посоветуете?
+o: Avete un tavolo per quattro persone? = У вас есть столик на четверых?
+t: Счёт, пожалуйста. = Il conto, per favore / Il conto per piacere / Mi porta il conto, per favore?
+== TEST
+c: «Avete prenotato?» — вы бронировали: | No, grazie. | *Sì, a nome Ivanov. | Sì, sono due euro.
+c: Хотите воду без газа: | acqua frizzante | *acqua naturale | acqua calda
+i: Un tavolo ___ due, per favore. = per %% Столик на двоих, пожалуйста.
+i: Di secondo ___ il pesce. {prendere, io} = prendo %% На второе я возьму рыбу.
+t: Всё было очень вкусно! = Era tutto buonissimo / Era tutto molto buono / Tutto era buonissimo
+o: C'è un errore nel conto. = В счёте ошибка.
+
+@id s-03
+@level A1
+@title In stazione
+@ru Покупаем билет на поезд
+Бумажный билет на региональный поезд перед посадкой нужно пробить в автомате на платформе (*timbrare / convalidare*), иначе возможен штраф. На табло смотрите *binario* (путь), *ritardo* (опоздание), *soppresso* (отменён).
+# Диалог
+> — Buongiorno, due biglietti per Firenze, per favore. | — Добрый день, два билета до Флоренции, пожалуйста.
+> — Solo andata o andata e ritorno? | — В один конец или туда и обратно?
+> — Andata e ritorno. A che ora parte il prossimo treno? | — Туда и обратно. Во сколько следующий поезд?
+> — Alle dieci e quindici, dal binario quattro. | — В десять пятнадцать, с четвёртого пути.
+> — È diretto o dobbiamo cambiare? | — Он прямой или нам нужно пересаживаться?
+> — Dovete cambiare a Bologna. | — Нужно пересесть в Болонье.
+> — Quanto costa? | — Сколько стоит?
+> — Sono sessanta euro. Ricordate di timbrare il biglietto! | — Шестьдесят евро. Не забудьте пробить билет!
+== EX
+c: «Solo andata?» — это… | туда и обратно | *в один конец | без пересадок
+c: На табло: *Ritardo 20'*. Это значит… | отправление через 20 минут | *опоздание 20 минут | путь 20
+c: На табло: *Soppresso*. Поезд… | задерживается | прибыл | *отменён
+c: Что сделать с бумажным билетом перед посадкой? | firmare | *timbrare | mangiare
+i: A che ___ parte il treno per Pisa? = ora %% Во сколько отправляется поезд в Пизу?
+i: Da quale ___ parte? = binario %% С какого пути отправляется?
+i: Un biglietto ___ Napoli. = per %% Один билет до Неаполя.
+o: Dobbiamo cambiare a Bologna? = Нам нужно пересаживаться в Болонье?
+t: Туда и обратно. = Andata e ritorno
+m: il binario = путь ; il ritardo = опоздание ; il cambio = пересадка ; la partenza = отправление ; l'arrivo = прибытие
+== TEST
+c: «Il treno è in partenza dal binario due» — поезд… | прибыл на второй путь | *отправляется со второго пути | опаздывает на два часа
+c: Как спросить, свободно ли место? | *È libero questo posto? | È gratis questo posto? | Dov'è il posto?
+i: Il treno è in ___ di un'ora. (опоздание) = ritardo %% Поезд опаздывает на час.
+t: Два билета до Рима, пожалуйста. = Due biglietti per Roma, per favore / Due biglietti per Roma per piacere
+o: Questo treno ferma a Pisa? = Этот поезд останавливается в Пизе?
+
+@id s-04
+@level A1
+@title In albergo
+@ru Заселяемся в гостиницу
+При заселении попросят документ у каждого гостя. Туристический сбор (*tassa di soggiorno*) во многих городах платят отдельно, на месте. *Primo piano* — это второй этаж по-нашему, наш первый — *pianterreno*.
+# Диалог
+> — Buonasera, ho una prenotazione a nome Ivanov. | — Добрый вечер, у меня бронь на имя Иванов.
+> — Buonasera. Una camera matrimoniale per tre notti, giusto? | — Добрый вечер. Номер с двуспальной кроватью на три ночи, верно?
+> — Sì, esatto. | — Да, верно.
+> — Mi dà i documenti, per favore? | — Дайте, пожалуйста, документы.
+> — Ecco i passaporti. La colazione è inclusa? | — Вот паспорта. Завтрак включён?
+> — Sì, dalle sette e mezza alle dieci. | — Да, с половины восьмого до десяти.
+> — Perfetto. Qual è la password del wi-fi? | — Отлично. Какой пароль от вай-фая?
+> — È scritta sulla chiave. Camera 205, secondo piano. L'ascensore è in fondo a destra. | — Он написан на ключе. Номер 205, третий этаж. Лифт в конце справа.
+# Если что-то не так
+> L'aria condizionata non funziona. | Кондиционер не работает.
+> Manca un asciugamano. | Не хватает одного полотенца.
+> Possiamo cambiare camera? | Можем ли мы поменять номер?
+== EX
+c: Вам нужен номер с двуспальной кроватью: | camera singola | *camera matrimoniale | camera doppia con letti separati
+c: «Secondo piano» — по-русски это… | второй этаж | *третий этаж | первый этаж
+c: В номере нет горячей воды: | C'è acqua calda | *Non c'è acqua calda | L'acqua è calda
+i: Ho una prenotazione a ___ Ivanov. = nome %% У меня бронь на имя Иванов.
+i: L'aria condizionata non ___ . {funzionare} = funziona %% Кондиционер не работает.
+i: La colazione è ___ ? (включён) = inclusa %% Завтрак включён?
+i: A che ora ___ lasciare la camera? {dovere, noi} = dobbiamo %% Во сколько нам нужно освободить номер?
+o: Posso lasciare i bagagli qui? = Можно оставить здесь багаж?
+t: Какой пароль от вай-фая? = Qual è la password del wi-fi? / Qual è la password del wifi? / Qual è la password wi-fi?
+== TEST
+c: «Mi dà un documento?» — вас просят… | подписать документ | *дать документ | оплатить
+c: Не хватает полотенца: | *Manca un asciugamano. | Ho un asciugamano. | L'asciugamano è pulito.
+i: Vorrei una camera per due ___ . (ночи) = notti %% Мне нужен номер на две ночи.
+t: У меня бронь. = Ho una prenotazione / Io ho una prenotazione / Ho prenotato
+o: La colazione è dalle sette alle dieci. = Завтрак с семи до десяти.
+
+@id s-05
+@level A1
+@title In aeroporto
+@ru Аэропорт и потерянный багаж
+# На регистрации
+> — Buongiorno. Passaporto, prego. Ha bagagli da imbarcare? | — Добрый день. Паспорт, пожалуйста. Багаж сдаёте?
+> — Sì, una valigia. E uno zaino come bagaglio a mano. | — Да, один чемодан. И рюкзак как ручная кладь.
+> — Preferisce il finestrino o il corridoio? | — Предпочитаете у окна или у прохода?
+> — Il finestrino, grazie. | — У окна, спасибо.
+> — L'imbarco è alle dieci, uscita B12. | — Посадка в десять, выход B12.
+# Багаж не прилетел
+> — Scusi, la mia valigia non è arrivata. | — Извините, мой чемодан не прибыл.
+> — Da dove viene? | — Откуда Вы прилетели?
+> — Da Alicante. È una valigia nera, grande. | — Из Аликанте. Это чёрный чемодан, большой.
+> — Deve compilare questo modulo. | — Вам нужно заполнить эту форму.
+> — Quando arriva? Il mio albergo è in centro. | — Когда он прибудет? Моя гостиница в центре.
+== EX
+c: «Uscita B12» в аэропорту — это… | аварийный выход | *выход на посадку B12 | ряд B, место 12
+c: *Il finestrino* — это место… | у прохода | *у окна | у выхода
+c: «Il volo è cancellato». Рейс… | *отменён | задержан | завершён
+i: La mia valigia non è ___ . {arrivare} = arrivata || *Valigia* женского рода. %% Мой чемодан не прибыл.
+i: Ho solo il bagaglio a ___ . = mano %% У меня только ручная кладь.
+i: Dov'è il ___ bagagli? (выдача) = ritiro %% Где выдача багажа?
+o: L'imbarco è alle dieci. = Посадка в десять.
+t: Мой багаж не прибыл. = Il mio bagaglio non è arrivato / I miei bagagli non sono arrivati / La mia valigia non è arrivata
+m: il volo = рейс ; l'imbarco = посадка ; il ritiro bagagli = выдача багажа ; la dogana = таможня ; la fila = очередь
+== TEST
+c: «Ha bagagli da imbarcare?» — спрашивают, есть ли… | ручная кладь | *багаж для сдачи | посадочный талон
+c: «Il volo è in ritardo di due ore». | *Рейс задерживается на два часа. | Рейс вылетает в два. | Рейс отменён.
+i: Preferisco il ___ . (место у прохода) = corridoio %% Я предпочитаю у прохода.
+t: Где выдача багажа? = Dov'è il ritiro bagagli? / Dov'è il ritiro dei bagagli?
+o: È una valigia nera, grande. = Это чёрный чемодан, большой.
+
+@id s-06
+@level A1
+@title In giro per la città
+@ru Спрашиваем дорогу и едем
+Билет на автобус обычно покупают заранее — *in tabaccheria*, в автомате или приложении, и пробивают внутри. Во многих городах можно приложить банковскую карту.
+# Как пройти
+> — Scusi, come arrivo al Duomo? | — Извините, как дойти до собора?
+> — Vada dritto fino al semaforo, poi giri a sinistra. | — Идите прямо до светофора, потом поверните налево.
+> — È lontano? | — Это далеко?
+> — No, a piedi sono dieci minuti. Oppure prenda l'autobus numero 6. | — Нет, пешком десять минут. Или садитесь на автобус номер 6.
+> — Dov'è la fermata? | — Где остановка?
+> — Lì, di fronte alla farmacia. Scenda alla terza fermata. | — Там, напротив аптеки. Выходите на третьей остановке.
+# В такси
+> — Buonasera, dove andiamo? | — Добрый вечер, куда едем?
+> — In via Garibaldi 15, per favore. Quanto costa più o meno? | — На улицу Гарибальди, 15, пожалуйста. Сколько это примерно стоит?
+> — Circa quindici euro. | — Около пятнадцати евро.
+== EX
+c: «Giri a sinistra» — это… | поверните направо | *поверните налево | идите прямо
+c: «Vada dritto fino al semaforo» — идите прямо до… | перекрёстка | моста | *светофора
+c: «Di fronte alla farmacia» — … | за аптекой | *напротив аптеки | рядом с аптекой
+c: Где купить билет на автобус? | in farmacia | *in tabaccheria | in banca
+i: Scusi, come ___ alla stazione? {arrivare, io} = arrivo %% Извините, как мне добраться до вокзала?
+i: È lontano ___ qui? = da %% Это далеко отсюда?
+i: ___ alla prossima fermata. {scendere, Lei} = Scenda %% Выходите на следующей остановке.
+o: Questo autobus va in centro? = Этот автобус идёт в центр?
+t: Я заблудился. = Mi sono perso / Mi sono persa / Scusi, mi sono perso
+m: a destra = направо ; a sinistra = налево ; dritto = прямо ; in fondo = в конце ; all'angolo = на углу
+== TEST
+c: «Prenda la seconda a destra»: | Возьмите две правые | *Поверните на втором повороте направо | Идите прямо две улицы
+c: «A piedi sono dieci minuti»: | *Пешком десять минут | Поезд через десять минут | Десять остановок
+i: La fermata è ___ fronte al museo. = di %% Остановка напротив музея.
+t: Где остановка автобуса? = Dov'è la fermata dell'autobus? / Dov'è la fermata del bus?
+o: Mi porti a questo indirizzo, per favore. = Отвезите меня по этому адресу, пожалуйста.
+
+@id s-07
+@level A1
+@title Fare la spesa e lo shopping
+@ru Рынок и магазин одежды
+# На рынке
+Вес меряют в *etti*: *un etto* = 100 г. Фрукты на рынке лучше не трогать руками: покажите и попросите.
+> — Buongiorno, mi dica! | — Добрый день, слушаю Вас!
+> — Un chilo di pomodori e due etti di prosciutto crudo, per favore. | — Килограмм помидоров и двести граммов сыровяленой ветчины, пожалуйста.
+> — Altro? | — Что-нибудь ещё?
+> — No, basta così. Quant'è? | — Нет, это всё. Сколько с меня?
+# В магазине одежды
+> — Posso aiutarLa? | — Могу Вам помочь?
+> — Sto solo guardando, grazie. | — Я только смотрю, спасибо.
+> — Scusi, avete questa maglietta in blu? | — Извините, у вас есть эта футболка в синем цвете?
+> — Certo. Che taglia porta? | — Конечно. Какой у Вас размер?
+> — La media. Posso provarla? | — M. Можно её примерить?
+> — Il camerino è lì. Come va? | — Примерочная там. Ну как?
+> — È un po' stretta. Avete una taglia più grande? | — Немного узка. Есть размер побольше?
+> — Mi piace, la prendo. Posso pagare con la carta? | — Нравится, беру. Можно заплатить картой?
+== EX
+c: *Due etti* — это… | 20 г | *200 г | 2 кг
+c: Продавец: «Posso aiutarLa?» Вы просто смотрите: | *Sto solo guardando, grazie. | Sì, sono solo. | Aiuto!
+c: «Che taglia porta?» — спрашивают о… | цвете | *размере одежды | цене
+c: Футболка мала: | È larga. | *È stretta. | È gratis.
+i: Un chilo ___ pomodori, per favore. = di %% Килограмм помидоров, пожалуйста.
+i: Posso ___ questa giacca? (примерить) = provare || После *posso* — инфинитив. %% Можно примерить эту куртку?
+i: Avete una taglia più ___ ? (больше) = grande %% Есть размер побольше?
+o: Basta così, grazie. Quant'è? = Это всё, спасибо. Сколько с меня?
+t: Можно это примерить? = Posso provarlo? / Posso provarla? / Lo posso provare? / Posso provare questo?
+== TEST
+c: «Altro?» — вам больше ничего не нужно: | *No, basta così. | Sì, un altro. | Prego.
+c: «Contanti o carta?» — | размер или цвет | *наличные или карта | чек или пакет
+i: Due ___ di formaggio. (200 г) = etti %% Двести граммов сыра.
+t: Это слишком дорого. = È troppo caro / È troppo cara
+o: Mi piace, lo prendo. = Мне нравится, беру.
+
+@id s-08
+@level A1
+@title In farmacia e dal medico
+@ru В аптеке и у врача
+Аптеку узнают по зелёному кресту. Ночью и в праздники работает дежурная — *farmacia di turno*. Экстренный номер — 112. Этот урок учит словам, а не лечению: о лекарствах и дозах спрашивайте фармацевта.
+# Диалог
+> — Buongiorno, ho mal di gola e la tosse. | — Добрый день, у меня болит горло и кашель.
+> — Ha la febbre? | — Температура есть?
+> — Sì, trentotto. | — Да, тридцать восемь.
+> — È allergico a qualche medicina? | — У Вас есть аллергия на какие-нибудь лекарства?
+> — Sì, sono allergico agli antibiotici. | — Да, у меня аллергия на антибиотики.
+> — Prenda questo sciroppo tre volte al giorno, dopo i pasti. | — Принимайте этот сироп три раза в день, после еды.
+> — Serve la ricetta? | — Нужен рецепт?
+> — No, questo è senza ricetta. Se non sta meglio, vada dal medico. | — Нет, это без рецепта. Если не станет лучше, идите к врачу.
+# Что болит
+- *Ho mal di* + часть тела: *mal di testa, mal di denti, mal di pancia*.
+- *Mi fa male* + одно, *mi fanno male* + несколько: *Mi fa male il piede. Mi fanno male i piedi.*
+== EX
+c: «Ho mal di testa»: | У меня температура | *У меня болит голова | У меня болит живот
+c: «Tre volte al giorno, dopo i pasti»: | три раза в неделю до еды | *три раза в день после еды | каждые три часа натощак
+c: *Farmacia di turno* — это… | закрытая аптека | *дежурная аптека | аптека в аэропорту
+c: Mi ___ male i piedi. | fa | *fanno | faccio || Две стопы — *fanno*. %% У меня болят ноги.
+i: Mi ___ male la schiena. {fare} = fa %% У меня болит спина.
+i: Ho bisogno ___ un medico. = di %% Мне нужен врач.
+i: Ha qualcosa ___ la tosse? = per %% У Вас есть что-нибудь от кашля?
+o: Sono allergico agli antibiotici. = У меня аллергия на антибиотики.
+t: У меня температура. = Ho la febbre / Io ho la febbre
+== TEST
+c: «Serve la ricetta?» — вопрос о… | цене | *рецепте | дозе
+c: Болит зуб: | *Ho mal di denti. | Ho i denti. | Ho mal di schiena.
+i: Mio figlio ___ la febbre. {avere} = ha %% У моего сына температура.
+t: Где аптека? = Dov'è la farmacia? / Dov'è una farmacia? / Dove è la farmacia?
+t: У меня болит голова. = Ho mal di testa / Mi fa male la testa / Ho il mal di testa
+
+@id s-09
+@level A1
+@title Musei e monumenti
+@ru В музее
+В популярные музеи билеты со временем входа лучше купить заранее: очередь в кассу бывает долгой, а места заканчиваются. Многие музеи закрыты по понедельникам. В церкви просят прикрыть плечи и колени.
+# Диалог
+> — Buongiorno, due biglietti interi e uno ridotto, per favore. | — Добрый день, два взрослых билета и один льготный, пожалуйста.
+> — Quanti anni ha il bambino? | — Сколько лет ребёнку?
+> — Ha dieci anni. | — Ему десять.
+> — Allora per lui è gratis. Avete prenotato l'orario? | — Тогда для него бесплатно. Вы бронировали время?
+> — No. Dobbiamo aspettare? | — Нет. Нам придётся ждать?
+> — Il prossimo ingresso è alle undici. | — Следующий вход в одиннадцать.
+> — Va bene. C'è un'audioguida in russo o in spagnolo? | — Хорошо. Есть аудиогид на русском или на испанском?
+> — Sì, costa sei euro. Lo zaino va al guardaroba. | — Да, стоит шесть евро. Рюкзак нужно сдать в гардероб.
+> — Possiamo fare foto? | — Можно фотографировать?
+> — Sì, ma senza flash. | — Да, но без вспышки.
+== EX
+c: *Biglietto ridotto* — это билет… | полный | *льготный | групповой
+c: «Lo zaino va al guardaroba»: | рюкзак можно взять с собой | *рюкзак нужно сдать в гардероб | рюкзак потерян
+c: «Senza flash» — фотографировать… | нельзя | *можно, но без вспышки | только со вспышкой
+c: «Chiuso il lunedì»: | закрыто в этот понедельник | *закрыто каждый понедельник | открыто в понедельник
+i: A che ora ___ il museo? {chiudere} = chiude %% Во сколько закрывается музей?
+i: ___ fare una foto? {potere, io} = Posso %% Можно сфотографировать?
+i: C'è ___ audioguida in russo? = un' || Женский род перед гласной. %% Есть аудиогид на русском?
+o: Bisogna prenotare la visita? = Нужно ли бронировать посещение?
+t: Два билета, пожалуйста. = Due biglietti, per favore / Due biglietti per piacere
+== TEST
+c: «Vietato fotografare»: | Фотографии в продаже | *Фотографировать запрещено | Фотографируйте здесь
+c: «L'ultimo ingresso è alle cinque»: | музей закрывается в пять | *последний вход в пять | музей открывается в пять
+i: Il museo è aperto ___ nove alle sette. = dalle %% Музей открыт с девяти до семи.
+t: Можете нас сфотографировать? (вежливо) = Può farci una foto? / Ci può fare una foto? / Ci fa una foto?
+o: Quanto costa il biglietto intero? = Сколько стоит взрослый билет?
+
+@id s-10
+@level A1
+@title Noleggiare una macchina
+@ru Машина: прокат, парковка, заправка
+Центры многих городов — *ZTL* (*zona a traffico limitato*): въезд по пропускам, камеры, штрафы приходят по почте. Если гостиница внутри, спросите, может ли она оформить въезд. Разметка: синие линии — платно, белые — обычно бесплатно, жёлтые — для местных или инвалидов. Значение проверяйте по знаку рядом.
+# В прокате
+> — Buongiorno, ho prenotato una macchina a nome Ivanov. | — Добрый день, я бронировал машину на имя Иванов.
+> — Patente e carta di credito, per favore. | — Права и кредитную карту, пожалуйста.
+> — Ecco. L'assicurazione è completa? | — Вот. Страховка полная?
+> — No, c'è una franchigia di mille euro. | — Нет, есть франшиза — тысяча евро.
+> — Dobbiamo restituire la macchina con il pieno? | — Нужно вернуть машину с полным баком?
+> — Sì, con il pieno. | — Да, с полным.
+# На заправке
+> — Il pieno di benzina, per favore. | — Полный бак бензина, пожалуйста.
+> — Self o servito? | — Самообслуживание или с заправщиком?
+> — Servito, grazie. | — С заправщиком, спасибо.
+== EX
+c: *ZTL* на знаке — это… | зона бесплатной парковки | *зона ограниченного въезда | заправка
+c: «Self o servito?» — *servito* значит… | вы заправляете сами (дешевле) | *вас заправляет сотрудник (дороже) | только наличные
+c: *Gasolio* — это… | бензин | *дизель | газ || По-испански тоже *gasóleo*. Бензин — *benzina*.
+c: *Senso unico* — … | *одностороннее движение | тупик | парковка запрещена
+i: Il ___ di benzina, per favore. (полный бак) = pieno %% Полный бак бензина, пожалуйста.
+i: Ho una ___ a terra. (колесо спустило) = gomma %% У меня спустило колесо.
+i: Posso ___ qui? (парковаться) = parcheggiare %% Здесь можно парковаться?
+o: L'assicurazione è inclusa nel prezzo? = Страховка включена в цену?
+t: Машина не заводится. = La macchina non parte / L'auto non parte / La mia macchina non parte
+== TEST
+c: *Divieto di sosta*: | платная парковка | *стоянка запрещена | остановка автобуса
+c: «Patente, per favore» — вас просят… | паспорт | *водительские права | чек
+i: Vorrei ___ una macchina per tre giorni. (взять напрокат) = noleggiare %% Я хотел бы взять машину на три дня.
+t: Здесь можно парковаться? = Posso parcheggiare qui? / Si può parcheggiare qui? / Possiamo parcheggiare qui?
+o: Dobbiamo restituire la macchina con il pieno. = Мы должны вернуть машину с полным баком.
+
+@id s-11
+@level A1
+@title Emergenze
+@ru Если что-то случилось
+Единый экстренный номер в Италии и во всём ЕС — *112*: полиция, скорая, пожарные. Звонок бесплатный. О краже документов заявляют в *questura* или карабинерам: копия заявления (*denuncia*) нужна для консульства и страховой.
+# Звонок 112
+> — Pronto, emergenza. Che cosa è successo? | — Алло, служба спасения. Что случилось?
+> — C'è stato un incidente. Serve un'ambulanza. | — Произошла авария. Нужна скорая.
+> — Dove siete? | — Где вы находитесь?
+> — In via Roma 20, vicino alla stazione. | — На улице Рома, 20, рядом с вокзалом.
+> — Ci sono feriti? | — Есть пострадавшие?
+> — Sì, una persona. | — Да, один человек.
+> — Arriviamo subito. Resti in linea. | — Сейчас приедем. Оставайтесь на линии.
+# В полиции
+> — Mi hanno rubato il portafoglio. | — У меня украли бумажник.
+> — Dove e quando? | — Где и когда?
+> — In metropolitana, un'ora fa. | — В метро, час назад.
+> — Cosa c'era dentro? | — Что в нём было?
+> — I soldi, le carte e il passaporto. Vorrei fare una denuncia. | — Деньги, карты и паспорт. Я хочу подать заявление.
+== EX
+c: Номер экстренных служб в Италии: | 102 | *112 | 911
+c: «Mi hanno rubato la borsa»: | я потерял сумку | *у меня украли сумку | я купил сумку
+c: «Resti in linea»: | положите трубку | *оставайтесь на линии | перезвоните
+c: *La denuncia* — это… | *заявление в полицию | рецепт врача | штраф
+i: ___ un'ambulanza! {chiamare, Lei} = Chiami %% Вызовите скорую!
+i: Ho ___ il passaporto. {perdere} = perso %% Я потерял паспорт.
+i: C'è ___ un incidente. {essere} = stato %% Произошла авария.
+o: Mi hanno rubato il portafoglio. = У меня украли бумажник.
+t: Помогите! Вызовите полицию! = Aiuto! Chiami la polizia! / Aiuto! Chiamate la polizia!
+m: Aiuto! = Помогите! ; Al ladro! = Держи вора! ; Al fuoco! = Пожар! ; Attenzione! = Осторожно! ; È urgente! = Это срочно!
+== TEST
+c: «Che cosa è successo?» — | Кто Вы? | *Что случилось? | Где Вы?
+c: «Ci sono feriti?» — спрашивают, есть ли… | свидетели | *пострадавшие | документы
+i: Mi ___ rubato il telefono. {avere, loro} = hanno %% У меня украли телефон.
+t: Где консульство? = Dov'è il consolato? / Dove è il consolato?
+t: Мне нужна помощь. = Ho bisogno di aiuto / Mi serve aiuto
+o: Serve un'ambulanza in via Roma 20. = Нужна скорая на улицу Рома, 20.

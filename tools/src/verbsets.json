@@ -1,0 +1,8 @@
+{"names":{"viaggio":"В поездке","basic":"Базовые","irr":"Неправильные","isc":"С -isc-","refl":"Возвратные","essere":"Passato с essere"},
+"sets":{
+"viaggio":["prenotare","pagare","prendere","cercare","arrivare","partire","scendere","salire","cambiare","chiedere","aspettare","visitare","noleggiare","tornare"],
+"basic":["essere","avere","parlare","mangiare","abitare","prendere","vedere","dormire","capire","fare","andare","volere"],
+"irr":["essere","avere","andare","fare","dare","stare","dire","sapere","potere","volere","dovere","venire","uscire","bere","rimanere","salire","scegliere","tenere"],
+"isc":["capire","finire","preferire","spedire","pulire"],
+"refl":["chiamarsi","svegliarsi","alzarsi","lavarsi","vestirsi","sedersi","fermarsi","riposarsi","divertirsi","sentirsi"],
+"essere":["andare","venire","arrivare","partire","tornare","entrare","uscire","salire","scendere","restare","cadere","nascere"]}}

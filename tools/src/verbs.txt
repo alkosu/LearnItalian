@@ -1,0 +1,141 @@
+essere | быть
+avere | иметь
+volere | хотеть
+potere | мочь
+dovere | быть должным
+fare | делать
+andare | идти, ехать
+stare | находиться, чувствовать себя
+dire | сказать, говорить
+venire | приходить, приезжать
+prendere | брать; заказывать (в баре)
+parlare | говорить, разговаривать
+capire | понимать
+sapere | знать, уметь
+vedere | видеть
+cercare | искать
+trovare | находить
+pagare | платить
+mangiare | есть, кушать
+bere | пить
+arrivare | приезжать, прибывать
+partire | уезжать, отправляться
+prenotare | бронировать
+comprare | покупать
+chiedere | спрашивать, просить
+dare | давать
+aspettare | ждать
+aiutare | помогать
+aprire | открывать
+chiudere | закрывать
+entrare | входить
+uscire | выходить
+salire | подниматься; садиться (в транспорт)
+scendere | спускаться; выходить (из транспорта)
+girare | поворачивать
+tornare | возвращаться
+costare | стоить
+preferire | предпочитать
+piacere | нравиться
+chiamare | звать; звонить
+chiamarsi | зваться (mi chiamo — меня зовут)
+visitare | посещать
+viaggiare | путешествовать
+guardare | смотреть
+sentire | слышать; чувствовать
+mettere | класть; надевать
+portare | нести, приносить; носить
+lasciare | оставлять
+perdere | терять; опаздывать (на поезд)
+cambiare | менять; делать пересадку
+provare | пробовать; примерять
+assaggiare | пробовать (еду)
+ordinare | заказывать
+scegliere | выбирать
+dormire | спать
+svegliarsi | просыпаться
+alzarsi | вставать
+lavarsi | мыться
+riposarsi | отдыхать
+fermarsi | останавливаться
+sedersi | садиться
+sbagliare | ошибаться
+scusare | извинять
+ripetere | повторять
+spiegare | объяснять
+mostrare | показывать
+scrivere | писать
+leggere | читать
+abitare | жить (проживать)
+vivere | жить
+lavorare | работать
+studiare | учиться, изучать
+conoscere | знать, быть знакомым
+pensare | думать
+credere | верить, полагать
+rispondere | отвечать
+telefonare | звонить
+mandare | отправлять
+ricevere | получать
+spendere | тратить
+noleggiare | брать напрокат
+affittare | снимать (жильё)
+parcheggiare | парковаться
+guidare | водить машину
+camminare | ходить пешком
+attraversare | переходить (улицу)
+seguire | следовать
+continuare | продолжать
+iniziare | начинать
+finire | заканчивать
+restare | оставаться
+rimanere | оставаться
+fotografare | фотографировать
+nuotare | плавать
+ballare | танцевать
+ascoltare | слушать
+giocare | играть
+incontrare | встречать
+conoscersi | знакомиться
+divertirsi | развлекаться, хорошо проводить время
+sentirsi | чувствовать себя
+vestirsi | одеваться
+cenare | ужинать
+pranzare | обедать
+cucinare | готовить
+tagliare | резать
+offrire | предлагать, угощать
+servire | обслуживать; быть нужным
+accettare | принимать (карты и т. п.)
+firmare | подписывать
+controllare | проверять
+timbrare | пробивать (билет)
+spedire | отправлять (посылку)
+funzionare | работать (о приборе)
+rompere | ломать
+riparare | чинить
+accendere | включать, зажигать
+spegnere | выключать, тушить
+usare | пользоваться
+tenere | держать
+togliere | снимать, убирать
+dimenticare | забывать
+ricordare | помнить
+ricordarsi | вспоминать, помнить
+cadere | падать
+durare | длиться
+bastare | хватать, быть достаточным
+succedere | случаться
+mancare | не хватать
+rubare | красть
+correre | бежать
+amare | любить
+ringraziare | благодарить
+salutare | здороваться, прощаться
+presentare | представлять (знакомить)
+consigliare | советовать
+tradurre | переводить (на другой язык)
+imparare | учить, осваивать
+pulire | убирать, чистить
+piovere | идти (о дожде)
+nascere | рождаться

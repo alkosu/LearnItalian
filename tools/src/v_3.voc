@@ -1,0 +1,205 @@
+@id v-19
+@level A1
+@title Il mare e il tempo
+@ru Море и погода
+il mare | море | Andiamo al mare. Il mare è calmo. = Мы идём на море. Море спокойное.
+la spiaggia | пляж | La spiaggia è libera. = Пляж бесплатный.
+la sabbia | песок | La sabbia è calda. = Песок горячий.
+l'ombrellone | пляжный зонт | L'ombrellone costa dieci euro. = Зонт стоит десять евро.
+il lettino | шезлонг | Un ombrellone e un lettino. = Зонт и один шезлонг.
+l'isola | остров | L'isola è piccola. = Остров маленький.
+la barca | лодка | Facciamo un giro in barca. = Мы катаемся на лодке.
+il lago | озеро | Il lago di Como è famoso. = Озеро Комо знаменито.
+la montagna | гора, горы | Preferisco la montagna. = Я предпочитаю горы.
+il sole | солнце | Oggi c'è il sole. = Сегодня солнечно.
+la pioggia | дождь | Che pioggia! = Какой дождь!
+piove | идёт дождь | Oggi piove tutto il giorno. = Сегодня весь день дождь.
+il vento | ветер | C'è molto vento. = Очень ветрено.
+fa caldo | жарко | In agosto fa caldo. = В августе жарко.
+fa freddo | холодно | La sera fa freddo. = Вечером холодно.
+bel tempo | хорошая погода | Domani fa bel tempo. = Завтра хорошая погода.
+l'ombrello | зонт (от дождя) | Ho lasciato l'ombrello in taxi. = Я оставил зонт в такси.
+l'estate | лето | L'estate è calda. = Лето жаркое.
+l'inverno | зима | L'inverno qui è mite. = Зима здесь мягкая.
+la primavera | весна | La primavera è la stagione migliore. = Весна — лучшее время года.
+l'autunno | осень | L'autunno in Toscana è bello. = Осень в Тоскане красивая.
+l'asciugamano da mare | пляжное полотенце | Prendi l'asciugamano da mare! = Возьми пляжное полотенце!
+
+@id v-20
+@level A1
+@title In macchina
+@ru На машине
+la macchina | машина | La macchina è nel parcheggio. = Машина на парковке.
+il noleggio | прокат | Il noleggio costa sessanta euro al giorno. = Прокат стоит шестьдесят евро в день.
+l'assicurazione | страховка | L'assicurazione è inclusa? = Страховка включена?
+la benzina | бензин | La benzina è cara. = Бензин дорогой.
+il gasolio | дизельное топливо | La macchina va a gasolio. = Машина ездит на дизеле.
+il distributore | заправка | Il distributore è a due chilometri. = Заправка в двух километрах.
+il pieno | полный бак | Il pieno, per favore. = Полный бак, пожалуйста.
+l'autostrada | автомагистраль | L'autostrada è a pagamento. = Автомагистраль платная.
+il casello | пункт оплаты на магистрали | Si paga al casello. Il casello è vicino. = Платят на пункте оплаты. Он рядом.
+il parcheggio | парковка | Il parcheggio è gratuito. = Парковка бесплатная.
+il parchimetro | паркомат | Il parchimetro non accetta la carta. = Паркомат не принимает карту.
+la rotonda | круговой перекрёсток | Alla rotonda, seconda uscita. La rotonda è grande. = На круге второй съезд. Круг большой.
+il traffico | дорожное движение, пробки | Il traffico è terribile. = Пробки ужасные.
+la gomma | шина | Ho una gomma a terra. = У меня спустило колесо.
+il guasto | поломка | C'è un guasto al motore. = Поломка двигателя.
+l'incidente | авария | L'incidente è sulla statale. = Авария на трассе.
+il carro attrezzi | эвакуатор | Chiami il carro attrezzi. = Вызовите эвакуатор.
+la zona a traffico limitato | зона ограниченного въезда (ZTL) | Il centro è zona a traffico limitato. = Центр — зона ограниченного въезда.
+il limite di velocità | ограничение скорости | Il limite di velocità è cinquanta. = Ограничение скорости — пятьдесят.
+il cambio automatico | автоматическая коробка передач | Vorrei il cambio automatico. = Мне нужна автоматическая коробка.
+il seggiolino | детское кресло | Serve un seggiolino per il bambino. = Нужно детское кресло для ребёнка.
+
+@id v-21
+@level A1
+@title Telefono e internet
+@ru Телефон и интернет
+il telefono | телефон | Il telefono è scarico. = Телефон разрядился.
+il cellulare | мобильный телефон | Ho perso il cellulare. = Я потерял мобильный.
+la password | пароль | Qual è la password del wi-fi? = Какой пароль от вай-фая?
+la rete | сеть | La rete è molto lenta. = Сеть очень медленная.
+la scheda SIM | SIM-карта | Vorrei una scheda SIM italiana. = Мне нужна итальянская SIM-карта.
+la ricarica | пополнение счёта | Una ricarica da venti euro. = Пополнение на двадцать евро.
+la batteria | батарея, аккумулятор | La batteria è quasi finita. = Батарея почти села.
+il messaggio | сообщение | Ti mando un messaggio. = Я отправлю тебе сообщение.
+la chiamata | звонок | Devo fare una chiamata. = Мне нужно позвонить.
+il sito | сайт | Il sito non funziona. = Сайт не работает.
+pronto | алло; готов | Pronto, chi parla? = Алло, кто говорит?
+lento, -a | медленный | La connessione è lenta. = Соединение медленное.
+l'ufficio postale | почта | L'ufficio postale apre alle otto. = Почта открывается в восемь.
+il francobollo | почтовая марка | Un francobollo per la Spagna. = Марка в Испанию.
+la lettera | буква; письмо | Come si scrive, lettera per lettera? = Как это пишется, буква за буквой?
+la chiocciola | значок @ | Alessio chiocciola gmail punto com. = Alessio собака gmail точка com.
+
+@id v-22
+@level A1
+@title Problemi ed emergenze
+@ru Проблемы и экстренные случаи
+aiuto | помощь; «помогите!» | Aiuto! Chiamate un medico! = Помогите! Вызовите врача!
+l'ambulanza | скорая помощь | Chiami l'ambulanza! = Вызовите скорую!
+la polizia | полиция | Devo chiamare la polizia. = Мне нужно вызвать полицию.
+i carabinieri | карабинеры (полиция) | I carabinieri sono in piazza. = Карабинеры на площади.
+i vigili del fuoco | пожарные | Chiami i vigili del fuoco! = Вызовите пожарных!
+il ladro | вор | Al ladro! Fermate il ladro! = Держите вора!
+il furto | кража | Vorrei denunciare un furto. = Я хочу заявить о краже.
+la denuncia | заявление (в полицию) | Devo fare una denuncia. = Мне нужно подать заявление.
+il portafoglio | кошелёк, бумажник | Ho perso il portafoglio. = Я потерял бумажник.
+l'ambasciata | посольство | Dov'è l'ambasciata? = Где посольство?
+il consolato | консульство | Il consolato è a Milano. = Консульство в Милане.
+gli oggetti smarriti | бюро находок | L'ufficio per gli oggetti smarriti è lì. = Бюро находок там.
+il pericolo | опасность | Attenzione, pericolo! Il pericolo è la corrente. = Внимание, опасно! Опасность — течение.
+pericoloso, -a | опасный | È una strada pericolosa. = Это опасная дорога.
+urgente | срочный | È urgente, per favore! = Это срочно, пожалуйста!
+il problema | проблема | C'è un problema con la camera. = Есть проблема с номером.
+mi sono perso / mi sono persa | я заблудился / я заблудилась | Scusi, mi sono perso. = Извините, я заблудился.
+ho bisogno di | мне нужно | Ho bisogno di aiuto. = Мне нужна помощь.
+
+@id v-23
+@level A1
+@title Cartelli e avvisi
+@ru Вывески и объявления
+entrata | вход | Entrata libera. = Вход свободный.
+uscita | выход | Uscita di emergenza. = Аварийный выход.
+spingere | толкать (на двери: «от себя») | Per aprire, spingere la porta. = Чтобы открыть, толкните дверь.
+tirare | тянуть (на двери: «на себя») | Per aprire, tirare la maniglia. = Чтобы открыть, потяните ручку.
+vietato, -a | запрещено | Vietato fumare. = Курить запрещено.
+vietato l'ingresso | вход запрещён | Zona militare, vietato l'ingresso. = Военная зона, вход запрещён.
+attenzione | внимание, осторожно | Attenzione ai borseggiatori. = Осторожно, карманники.
+guasto, -a | не работает, неисправен | L'ascensore è guasto. = Лифт неисправен.
+fuori servizio | не работает, не обслуживает | Distributore fuori servizio. = Автомат не работает.
+chiuso per ferie | закрыто на отпуск | Ad agosto: chiuso per ferie. = В августе: закрыто на отпуск.
+in vendita | в продаже | I biglietti sono in vendita qui. = Билеты в продаже здесь.
+fuori | снаружи; выйдя за | Mangiamo fuori o dentro? = Едим снаружи или внутри?
+dentro | внутри | Dentro fa più fresco. = Внутри прохладнее.
+signori | мужской (туалет); господа | Il bagno dei signori è a sinistra. = Мужской туалет слева.
+signore | женский (туалет); дамы | Il bagno delle signore è a destra. = Женский туалет справа.
+acqua potabile | питьевая вода | Questa è acqua potabile. = Это питьевая вода.
+a pagamento | платно | Il parcheggio è a pagamento. = Парковка платная.
+in ritardo | с опозданием | Il treno è in ritardo di un'ora. = Поезд опаздывает на час.
+esaurito, -a | распродано, закончилось | I biglietti sono esauriti. Il modello è esaurito. = Билеты распроданы. Модель закончилась.
+divieto di sosta | стоянка запрещена | Qui c'è divieto di sosta. = Здесь стоянка запрещена.
+zona pedonale | пешеходная зона | Il centro è zona pedonale. = Центр — пешеходная зона.
+
+@id v-24
+@level A1
+@title La famiglia e le persone
+@ru Семья и люди
+la famiglia | семья | Viaggio con la famiglia. = Я путешествую с семьёй.
+la moglie | жена | Mia moglie è in camera. = Моя жена в номере.
+il marito | муж | Mio marito guida. = Мой муж за рулём.
+il figlio | сын | Mio figlio ha dieci anni. = Моему сыну десять лет.
+la figlia | дочь | Nostra figlia studia a Roma. = Наша дочь учится в Риме.
+i genitori | родители | I miei genitori vivono in Russia. = Мои родители живут в России.
+il fratello | брат | Mio fratello arriva domani. = Мой брат приезжает завтра.
+la sorella | сестра | Mia sorella parla italiano. = Моя сестра говорит по-итальянски.
+l'amico / l'amica | друг / подруга | Aspetto un amico. = Я жду друга.
+il bambino / la bambina | ребёнок (мальчик / девочка) | Un menù per il bambino, per favore. = Меню для ребёнка, пожалуйста.
+il ragazzo | парень, юноша | Il ragazzo lavora al bar. = Парень работает в баре.
+la ragazza | девушка | La ragazza alla cassa è gentile. = Девушка на кассе любезная.
+l'uomo | мужчина; человек | L'uomo con il cappello è la guida. = Мужчина в шляпе — гид.
+la donna | женщина | La donna vende fiori. = Женщина продаёт цветы.
+la gente | люди, народ | La gente qui è simpatica. = Люди здесь приятные.
+l'anno | год | Quest'anno torniamo in Italia. L'anno è finito. = В этом году мы вернёмся в Италию. Год закончился.
+insieme | вместе | Paghiamo tutto insieme. = Мы платим всё вместе.
+solo, -a | один; только | Viaggio da solo. = Я путешествую один.
+tutti | все | Siamo tutti qui. = Мы все здесь.
+gentile | любезный | Lei è molto gentile. = Вы очень любезны.
+simpatico, -a | приятный, симпатичный (в общении) | Il cameriere è simpatico. = Официант приятный.
+
+@id v-25
+@level A1
+@title Aggettivi e avverbi utili
+@ru Полезные описания
+grande | большой | Una pizza grande, per favore. = Большую пиццу, пожалуйста.
+piccolo, -a | маленький | Una birra piccola, per favore. = Маленькое пиво, пожалуйста.
+nuovo, -a | новый | L'albergo è nuovo. = Гостиница новая.
+vecchio, -a | старый | La città vecchia è sul mare. = Старый город у моря.
+brutto, -a | некрасивый; плохой | Oggi fa brutto tempo. = Сегодня плохая погода.
+facile | лёгкий, простой | L'italiano è facile! = Итальянский лёгкий!
+difficile | трудный | Questa parola è difficile. = Это слово трудное.
+comodo, -a | удобный | Le scarpe sono comode. Il letto è comodo. = Туфли удобные. Кровать удобная.
+pesante | тяжёлый | Lo zaino è pesante. = Рюкзак тяжёлый.
+leggero, -a | лёгкий (по весу) | La valigia è leggera. = Чемодан лёгкий.
+giusto, -a | правильный | È il treno giusto? = Это тот поезд?
+sbagliato, -a | неправильный, ошибочный | Il conto è sbagliato. = Счёт неправильный.
+molto | очень; много | È molto lontano. = Это очень далеко.
+poco | мало | Parlo poco italiano. = Я мало говорю по-итальянски.
+un po' | немного | Parlo un po' di italiano. = Я немного говорю по-итальянски.
+troppo | слишком | È troppo caro. = Слишком дорого.
+più | больше; более | Può parlare più lentamente? = Можете говорить помедленнее?
+meno | меньше; менее | Costa meno di dieci euro. = Стоит меньше десяти евро.
+bene | хорошо | Qui si mangia bene. = Здесь хорошо кормят.
+male | плохо | Mi sento male. = Мне плохо.
+subito | сразу, сейчас же | Arrivo subito! = Уже иду!
+sempre | всегда; всё время | È sempre aperto. = Всегда открыто.
+mai | никогда | Non sono mai stato a Venezia. = Я никогда не был в Венеции.
+forse | может быть | Forse domani piove. = Возможно, завтра дождь.
+anche | тоже, также | Anche per me un caffè. = Мне тоже кофе.
+
+@id v-26
+@level A1
+@title Falsi amici: italiano e spagnolo
+@ru Ложные друзья: похоже на испанский, но нет
+burro | сливочное масло (исп. burro — осёл) | Pane, burro e marmellata. = Хлеб, масло и джем.
+salire | подниматься, садиться в транспорт (исп. salir — выходить) | Bisogna salire a piedi. = Нужно подниматься пешком.
+guardare | смотреть (исп. guardar — хранить) | Mi piace guardare il mare. = Я люблю смотреть на море.
+la gamba | нога (исп. gamba — креветка) | Ho male alla gamba. = У меня болит нога.
+il topo | мышь (исп. topo — крот) | C'è un topo in cucina! = На кухне мышь!
+la camera | комната, номер (исп. cámara — камера) | La camera è prenotata. = Номер забронирован.
+largo, -a | широкий (исп. largo — длинный) | Il fiume è largo. = Река широкая.
+il nome | имя (исп. nombre; а apellido = cognome) | A che nome? Il nome è Rossi. = На какое имя? Имя — Росси.
+subire | терпеть, переносить (исп. subir — подниматься) | Non voglio subire ritardi. = Я не хочу терпеть опоздания.
+l'autista | водитель (исп. autista — аутист) | L'autista dell'autobus è gentile. = Водитель автобуса любезный.
+la tovaglia | скатерть (исп. toalla — полотенце) | La tovaglia è bianca. = Скатерть белая.
+la carta | бумага; карта (исп. carta — письмо, меню) | Pago con la carta. = Я плачу картой.
+l'equipaggio | экипаж (исп. equipaje — багаж) | L'equipaggio saluta i passeggeri. = Экипаж приветствует пассажиров.
+aceto | уксус (исп. aceite — растительное масло) | Olio e aceto per l'insalata. = Масло и уксус для салата.
+la cantina | погреб, винный подвал (исп. cantina — столовая) | Visitiamo la cantina del vino. = Мы посещаем винный погреб.
+imbarazzata | смущённая (исп. embarazada — беременная) | Maria è un po' imbarazzata. = Мария немного смущена.
+il vaso | ваза, горшок (исп. vaso — стакан) | Il vaso è sul tavolo. = Ваза на столе.
+caldo, -a | горячий, тёплый (исп. caldo — бульон) | Attento, il piatto è caldo! = Осторожно, тарелка горячая!
+la mancia | чаевые (исп. mancha — пятно) | Lasciamo la mancia? = Оставим чаевые?
+la spalla | плечо (исп. espalda — спина) | Mi fa male la spalla. = У меня болит плечо.
+il negozio | магазин (исп. negocio — дело, бизнес) | Il negozio è chiuso. = Магазин закрыт.
+prendere | брать; садиться (на транспорт) (исп. prender — зажигать, хватать) | Dobbiamo prendere il treno. = Нам нужно сесть на поезд.

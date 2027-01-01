@@ -1,0 +1,262 @@
+// it | ru | Пример. = Перевод.
+@id v-01
+@level A1
+@title Saluti e cortesia
+@ru Приветствия и вежливость
+buongiorno | добрый день, доброе утро | Buongiorno, un caffè per favore. = Добрый день, один кофе, пожалуйста.
+buonasera | добрый вечер | Buonasera, abbiamo una prenotazione. = Добрый вечер, у нас бронь.
+buonanotte | спокойной ночи | Sono stanco, buonanotte! = Я устал, спокойной ночи!
+ciao | привет; пока (на «ты») | Ciao, Marco, come stai? = Привет, Марко, как дела?
+salve | здравствуйте (нейтрально) | Salve, avete un tavolo per due? = Здравствуйте, у вас есть столик на двоих?
+arrivederci | до свидания | Grazie di tutto, arrivederci! = Спасибо за всё, до свидания!
+a dopo | до скорого, увидимся позже | Vado al mare, a dopo! = Я иду на море, до скорого!
+grazie | спасибо | Grazie, Lei è molto gentile. = Спасибо, Вы очень любезны.
+grazie mille | большое спасибо | Grazie mille per l'aiuto! = Большое спасибо за помощь!
+prego | пожалуйста (в ответ); прошу, проходите | Prego, si accomodi. = Прошу, проходите.
+per favore | пожалуйста (просьба) | Il conto, per favore. = Счёт, пожалуйста.
+scusi | извините (на «Вы») | Scusi, dov'è la stazione? = Извините, где вокзал?
+scusa | извини (на «ты») | Scusa, sono in ritardo. = Извини, я опаздываю.
+mi dispiace | мне жаль, к сожалению | Mi dispiace, siamo al completo. = К сожалению, у нас нет мест.
+permesso | разрешите пройти | Permesso, devo scendere. = Разрешите, мне нужно выйти.
+piacere | очень приятно (при знакомстве) | Piacere, sono Anna. = Очень приятно, я Анна.
+certo | конечно | Certo, non c'è problema. = Конечно, без проблем.
+va bene | хорошо, ладно | Va bene, prendo questo. = Хорошо, беру это.
+d'accordo | согласен, договорились | D'accordo, a domani. = Договорились, до завтра.
+non capisco | я не понимаю | Scusi, non capisco. = Извините, я не понимаю.
+il signore | господин, мужчина | Il signore prende un tè. = Господин возьмёт чай.
+la signora | госпожа, женщина | La signora aspetta il taxi. = Женщина ждёт такси.
+
+@id v-02
+@level A1
+@title I numeri
+@ru Числа
+zero | ноль | Il prefisso è zero sei. = Код города — ноль шесть.
+uno | один | Un biglietto? — Sì, uno. = Один билет? — Да, один.
+due | два | Due cappuccini, per favore. = Два капучино, пожалуйста.
+tre | три | Restiamo tre notti. = Мы остаёмся на три ночи.
+quattro | четыре | Siamo in quattro. = Нас четверо.
+cinque | пять | Costa cinque euro. = Стоит пять евро.
+sei | шесть | Un tavolo per sei persone. = Столик на шесть человек.
+sette | семь | La colazione è alle sette. = Завтрак в семь.
+otto | восемь | Il museo apre alle otto. = Музей открывается в восемь.
+nove | девять | Il treno parte alle nove. = Поезд отправляется в девять.
+dieci | десять | Ci vogliono dieci minuti. = Нужно десять минут.
+undici | одиннадцать | Il check-out è alle undici. = Выезд в одиннадцать.
+dodici | двенадцать | La camera dodici è pronta. = Двенадцатый номер готов.
+quindici | пятнадцать | Un attimo, quindici minuti. = Минутку, пятнадцать минут.
+venti | двадцать | Il binario venti è in fondo. = Двадцатый путь в конце.
+ventuno | двадцать один | Mia figlia ha ventuno anni. = Моей дочери двадцать один год.
+trenta | тридцать | Il biglietto costa trenta euro. = Билет стоит тридцать евро.
+quaranta | сорок | Di scarpe porto il quaranta. = Я ношу сороковой размер обуви.
+cinquanta | пятьдесят | Ho solo cinquanta euro. = У меня только пятьдесят евро.
+sessanta | шестьдесят | Mancano sessanta chilometri. = Осталось шестьдесят километров.
+settanta | семьдесят | La camera costa settanta euro. = Номер стоит семьдесят евро.
+ottanta | восемьдесят | Sono ottanta chilometri. = Это восемьдесят километров.
+novanta | девяносто | Il biglietto vale novanta minuti. = Билет действует девяносто минут.
+cento | сто | Un prelievo di cento euro. = Снятие ста евро.
+mille | тысяча | Ci sono mille scalini! = Тут тысяча ступенек!
+primo, -a | первый | La prima strada a destra. = Первая улица направо.
+secondo, -a | второй | La seconda strada a sinistra. = Вторая улица налево.
+terzo, -a | третий | Scenda alla terza fermata. = Выходите на третьей остановке.
+mezzo, -a | половина, полтора (с половиной) | Mezzo litro di vino, per favore. = Пол-литра вина, пожалуйста.
+
+@id v-03
+@level A1
+@title Paesi, lingue e documenti
+@ru Страны, языки и документы
+l'Italia | Италия | L'Italia è bellissima. = Италия прекрасна.
+la Spagna | Испания | Viviamo in Spagna. = Мы живём в Испании.
+la Russia | Россия | Vengo dalla Russia. = Я из России.
+la Francia | Франция | Domani andiamo in Francia. = Завтра мы едем во Францию.
+la Germania | Германия | Loro vengono dalla Germania. = Они из Германии.
+la Svizzera | Швейцария | Il lago è vicino alla Svizzera. = Озеро недалеко от Швейцарии.
+italiano, -a | итальянский; итальянец | La cucina italiana mi piace. = Мне нравится итальянская кухня.
+russo, -a | русский | Sono russo, ma vivo in Spagna. = Я русский, но живу в Испании.
+spagnolo, -a | испанский; испанец | Parla spagnolo? = Вы говорите по-испански?
+inglese | английский; англичанин | C'è una guida in inglese? = Есть гид на английском?
+straniero, -a | иностранный; иностранец | La mia patente è straniera. = Мои права иностранные.
+la lingua | язык | L'italiano è una bella lingua. = Итальянский — красивый язык.
+la parola | слово | Non conosco questa parola. = Я не знаю этого слова.
+il nome | имя | Il mio nome è Alessio. = Моё имя Алессио.
+il cognome | фамилия | Come si scrive il cognome? = Как пишется фамилия?
+l'indirizzo | адрес | Ecco l'indirizzo dell'albergo. = Вот адрес гостиницы.
+il passaporto | паспорт | Il passaporto, prego. = Паспорт, пожалуйста.
+il documento | документ | Mi serve un documento. = Мне нужен документ.
+la carta d'identità | удостоверение личности | Ha la carta d'identità? = У Вас есть удостоверение личности?
+la patente | водительские права | La mia patente è spagnola. = Мои права испанские.
+il viaggio | поездка, путешествие | Buon viaggio! Il viaggio dura due ore. = Счастливого пути! Поездка длится два часа.
+la vacanza | отпуск, каникулы | Siamo qui in vacanza. = Мы здесь в отпуске.
+
+@id v-04
+@level A1
+@title Al bar
+@ru В баре: кофе и завтрак
+il bar | бар (кофейня) | Facciamo colazione al bar. = Мы завтракаем в баре.
+il caffè | кофе (эспрессо) | Un caffè, per favore. = Один эспрессо, пожалуйста.
+il caffè macchiato | эспрессо с каплей молока | Per me un caffè macchiato. = Мне эспрессо с молоком.
+il caffè lungo | эспрессо с большим количеством воды | Vorrei un caffè lungo. = Я бы хотел кофе послабее.
+il cappuccino | капучино | Un cappuccino e un cornetto. = Капучино и круассан.
+il latte | молоко | Un tè con il latte. = Чай с молоком.
+il tè | чай | Il tè è troppo caldo. = Чай слишком горячий.
+il cornetto | круассан | Un cornetto alla crema, per favore. = Круассан с кремом, пожалуйста.
+il panino | бутерброд (в булочке) | Un panino con il prosciutto. = Бутерброд с ветчиной.
+il tramezzino | треугольный сэндвич | Prendo un tramezzino al tonno. = Я возьму сэндвич с тунцом.
+la spremuta | свежевыжатый сок | Una spremuta d'arancia, grazie. = Свежевыжатый апельсиновый сок, спасибо.
+il succo | сок | Un succo di mela per il bambino. = Яблочный сок для ребёнка.
+l'acqua | вода | Un bicchiere d'acqua, per favore. = Стакан воды, пожалуйста.
+lo zucchero | сахар | Il caffè senza zucchero. = Кофе без сахара.
+il ghiaccio | лёд | Una cola senza ghiaccio. = Кола безо льда.
+il banco | барная стойка | Al banco costa meno. = У стойки дешевле.
+lo scontrino | чек | Prima lo scontrino alla cassa. = Сначала чек на кассе.
+la cassa | касса | Si paga alla cassa. = Платят на кассе.
+la colazione | завтрак | La colazione è inclusa? = Завтрак включён?
+dolce | сладкий; десерт | Il cornetto è molto dolce. = Круассан очень сладкий.
+da portare via | с собой (навынос) | Due caffè da portare via. = Два кофе с собой.
+ancora | ещё | Ancora un caffè, grazie. = Ещё один кофе, спасибо.
+
+@id v-05
+@level A1
+@title Al ristorante
+@ru В ресторане
+il ristorante | ресторан | Cerchiamo un ristorante tipico. = Мы ищем ресторан с местной кухней.
+la trattoria | траттория (простой ресторан) | La trattoria è piccola ma buona. = Траттория маленькая, но хорошая.
+il tavolo | стол, столик | Un tavolo per due, per favore. = Столик на двоих, пожалуйста.
+il menù | меню | Possiamo avere il menù? = Можно нам меню?
+il cameriere | официант | Il cameriere porta il pane. = Официант несёт хлеб.
+l'antipasto | закуска | Come antipasto prendo le olive. = На закуску я возьму оливки.
+il primo | первое блюдо (паста, ризотто, суп) | Di primo prendo gli spaghetti. = На первое я возьму спагетти.
+il secondo | второе блюдо (мясо, рыба) | Di secondo vorrei il pesce. = На второе я бы хотел рыбу.
+il contorno | гарнир | Un contorno di verdure. = Гарнир из овощей.
+il dolce | десерт | Il dolce della casa è il tiramisù. = Фирменный десерт — тирамису.
+il conto | счёт | Ci porta il conto, per favore? = Принесите нам счёт, пожалуйста.
+il coperto | плата за сервировку | Il coperto è due euro a persona. = Плата за сервировку — два евро с человека.
+la mancia | чаевые | La mancia non è obbligatoria. = Чаевые не обязательны.
+il piatto | тарелка; блюдо | Qual è il piatto del giorno? = Какое блюдо дня?
+il bicchiere | стакан, бокал | Un bicchiere di vino rosso. = Бокал красного вина.
+la forchetta | вилка | Mi manca la forchetta. = У меня нет вилки.
+il coltello | нож | Mi porta un coltello? = Принесёте мне нож?
+il cucchiaio | ложка | Il cucchiaio è sporco. = Ложка грязная.
+il tovagliolo | салфетка | Un altro tovagliolo, per favore. = Ещё одну салфетку, пожалуйста.
+la cena | ужин | La cena è alle otto. = Ужин в восемь.
+il pranzo | обед | Il pranzo è pronto. = Обед готов.
+buon appetito | приятного аппетита | Ecco la pizza, buon appetito! = Вот пицца, приятного аппетита!
+piccante | острый | È piccante questa salsa? = Этот соус острый?
+allergico, -a | аллергик, с аллергией | Sono allergico alle noci. = У меня аллергия на орехи.
+
+@id v-06
+@level A1
+@title Carne, pesce e verdura
+@ru Мясо, рыба, овощи
+la carne | мясо | Non mangio la carne. = Я не ем мясо.
+il pollo | курица | Il pollo è con le patate. = Курица с картошкой.
+il manzo | говядина | Il manzo è molto tenero. = Говядина очень нежная.
+il maiale | свинина | C'è il maiale in questo piatto? = В этом блюде есть свинина?
+il prosciutto crudo | сыровяленая ветчина | Melone con il prosciutto crudo. = Дыня с сыровяленой ветчиной.
+il pesce | рыба | Il pesce è fresco oggi? = Рыба сегодня свежая?
+i frutti di mare | морепродукты | Spaghetti con i frutti di mare. = Спагетти с морепродуктами.
+i gamberi | креветки | Mi piacciono i gamberi. = Я люблю креветки.
+le cozze | мидии | Le cozze sono una specialità. = Мидии — наше фирменное блюдо.
+l'uovo / le uova | яйцо / яйца | Vorrei le uova con il pane. = Я бы хотел яйца с хлебом.
+il formaggio | сыр | Il formaggio è di capra. = Сыр козий.
+la pasta | паста; пирожное | La pasta è al dente. = Паста аль денте.
+il riso | рис | Il risotto è riso con brodo. = Ризотто — это рис с бульоном.
+il pane | хлеб | Ancora un po' di pane, per favore. = Ещё немного хлеба, пожалуйста.
+la verdura | овощи | La verdura è di stagione. = Овощи сезонные.
+il pomodoro | помидор | Pasta con il pomodoro e basilico. = Паста с помидорами и базиликом.
+la cipolla | лук | Senza cipolla, per favore. = Без лука, пожалуйста.
+l'aglio | чеснок | C'è l'aglio nel sugo? = В соусе есть чеснок?
+la patata | картофель | Una patata al forno. = Запечённая картофелина.
+l'insalata | салат | L'insalata è mista. = Салат овощной, микс.
+i funghi | грибы | Sulla pizza ci sono i funghi. = На пицце грибы.
+il sale | соль | Mi passa il sale? = Передадите мне соль?
+il burro | сливочное масло | Il burro è sul pane. = Масло на хлебе.
+l'olio | растительное масло | L'olio d'oliva è buonissimo. = Оливковое масло превосходное.
+vegetariano, -a | вегетарианский; вегетарианец | C'è un piatto vegetariano? = Есть вегетарианское блюдо?
+
+@id v-07
+@level A1
+@title Frutta, gelato e bevande
+@ru Фрукты, мороженое, напитки
+la frutta | фрукты | La frutta è al mercato. = Фрукты — на рынке.
+la mela | яблоко | Una mela al giorno. = Одно яблоко в день.
+l'arancia | апельсин | L'arancia è siciliana. = Апельсин сицилийский.
+il limone | лимон | Un tè al limone. Il limone è fresco. = Чай с лимоном. Лимон свежий.
+la fragola | клубника | Un gelato alla fragola. = Клубничное мороженое.
+la pesca | персик | Questa pesca è dolce. = Этот персик сладкий.
+l'uva | виноград | L'uva bianca costa meno. = Белый виноград дешевле.
+l'anguria | арбуз | In estate mangiamo l'anguria. = Летом мы едим арбуз.
+il gelato | мороженое | Il gelato qui è artigianale. = Мороженое здесь домашнее.
+il cono | рожок | Un cono da tre euro. = Рожок за три евро.
+la coppetta | стаканчик (для мороженого) | In cono o coppetta? = В рожке или в стаканчике?
+il gusto | вкус | Che gusto preferisce? = Какой вкус предпочитаете?
+la panna | сливки | Con o senza panna? = Со сливками или без?
+la nocciola | фундук | Vorrei nocciola e cioccolato. = Мне фундук и шоколад.
+il vino | вино | Il vino rosso della casa. = Домашнее красное вино.
+la birra | пиво | Una birra alla spina. = Разливное пиво.
+la bottiglia | бутылка | Una bottiglia d'acqua naturale. = Бутылка воды без газа.
+naturale | без газа (о воде) | Acqua naturale o frizzante? = Вода без газа или с газом?
+frizzante | газированный | Un'acqua frizzante, grazie. = Воду с газом, спасибо.
+freddo, -a | холодный | La birra è fredda. = Пиво холодное.
+caldo, -a | горячий, тёплый | L'acqua calda non c'è. = Горячей воды нет.
+buono, -a | хороший, вкусный | Questo gelato è buono! = Это мороженое вкусное!
+
+@id v-08
+@level A1
+@title Giorni, mesi e orari
+@ru Дни, месяцы, время
+oggi | сегодня | Oggi visitiamo il Colosseo. = Сегодня мы идём в Колизей.
+domani | завтра | Partiamo domani mattina. = Мы уезжаем завтра утром.
+ieri | вчера | Ieri siamo arrivati a Roma. = Вчера мы приехали в Рим.
+adesso | сейчас | Adesso è chiuso. = Сейчас закрыто.
+dopo | после, потом | Ci vediamo dopo cena. = Увидимся после ужина.
+prima | раньше, до; сначала | Prima andiamo in albergo. = Сначала мы едем в гостиницу.
+presto | рано; скоро | Il treno parte presto. = Поезд отправляется рано.
+tardi | поздно | È tardi, andiamo! = Уже поздно, пойдём!
+la mattina | утро; утром | La mattina fa fresco. = Утром прохладно.
+il pomeriggio | вторая половина дня | Il pomeriggio siamo al mare. = После обеда мы на море.
+la sera | вечер; вечером | La sera usciamo a cena. = Вечером мы идём ужинать.
+la notte | ночь | Quanto costa a notte? La notte costa cento euro. = Сколько стоит ночь? Ночь стоит сто евро.
+il giorno | день | Resto un giorno in più. = Я останусь на день дольше.
+la settimana | неделя | Una settimana in Toscana. = Неделя в Тоскане.
+il mese | месяц | Agosto è il mese delle vacanze. = Август — месяц отпусков.
+l'ora | час; время | A che ora parte? L'ora esatta non la so. = Во сколько отправление? Точного времени не знаю.
+il minuto | минута | Aspetti un minuto. = Подождите минуту.
+lunedì | понедельник | Il museo è chiuso lunedì. = Музей закрыт в понедельник.
+martedì | вторник | Martedì andiamo a Firenze. = Во вторник мы едем во Флоренцию.
+mercoledì | среда | Il mercato è mercoledì. = Рынок бывает в среду.
+giovedì | четверг | Arriviamo giovedì sera. = Мы приезжаем в четверг вечером.
+venerdì | пятница | Venerdì c'è lo sciopero. = В пятницу забастовка.
+sabato | суббота | Sabato è tutto pieno. = В субботу всё занято.
+domenica | воскресенье | La domenica i negozi sono chiusi. = По воскресеньям магазины закрыты.
+gennaio | январь | A gennaio fa freddo. = В январе холодно.
+aprile | апрель | Ad aprile ci sono meno turisti. = В апреле меньше туристов.
+luglio | июль | A luglio fa molto caldo. = В июле очень жарко.
+agosto | август | Ad agosto i prezzi sono alti. = В августе цены высокие.
+
+@id v-09
+@level A1
+@title In stazione
+@ru На вокзале
+la stazione | вокзал, станция | La stazione è in centro. = Вокзал в центре.
+il treno | поезд | Il treno è in ritardo. = Поезд опаздывает.
+il biglietto | билет | Un biglietto per Napoli. = Один билет до Неаполя.
+la biglietteria | билетная касса | La biglietteria apre alle sei. = Билетная касса открывается в шесть.
+il binario | путь, платформа | Da quale binario parte? Dal binario due. = С какого пути отправление? Со второго.
+l'andata | билет в один конец | Solo l'andata, grazie. = Только в один конец, спасибо.
+andata e ritorno | туда и обратно | Un biglietto andata e ritorno per Pisa. = Билет до Пизы туда и обратно.
+la partenza | отправление | La partenza è alle dieci. = Отправление в десять.
+l'arrivo | прибытие | L'arrivo è previsto alle due. = Прибытие ожидается в два.
+il ritardo | опоздание | Il ritardo è di venti minuti. = Опоздание — двадцать минут.
+il cambio | пересадка; обмен | C'è un cambio a Bologna. = В Болонье пересадка.
+la coincidenza | стыковочный рейс | Ho perso la coincidenza! = Я опоздал на стыковку!
+diretto, -a | прямой, без пересадок | C'è un treno diretto? = Есть прямой поезд?
+il posto | место | Scusi, è libero questo posto? = Извините, это место свободно?
+il finestrino | окно (в поезде, самолёте) | Un posto vicino al finestrino. = Место у окна.
+la carrozza | вагон | La carrozza cinque è in testa. = Пятый вагон в голове поезда.
+l'orario | расписание | Dov'è l'orario dei treni? = Где расписание поездов?
+il deposito bagagli | камера хранения | C'è un deposito bagagli? = Есть камера хранения?
+la valigia | чемодан | La valigia è pesante. = Чемодан тяжёлый.
+lo zaino | рюкзак | Lo zaino è sotto il sedile. = Рюкзак под сиденьем.
+lo sciopero | забастовка | Oggi c'è lo sciopero dei treni. = Сегодня забастовка поездов.
+il controllore | контролёр | Il controllore chiede il biglietto. = Контролёр просит билет.
+soppresso, -a | отменён (о поезде) | Il treno per Roma è soppresso. = Поезд в Рим отменён.
